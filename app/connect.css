@@ -1,3 +1,4 @@
+@import "./interactive-hero.css";
 @import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
 
 :root{--ink:#12233b;--navy:#10233a;--muted:#64748b;--gold:#c5a36a;--paper:#f6f7f8;--line:#e4e8ed}
