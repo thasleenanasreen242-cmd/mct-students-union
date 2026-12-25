@@ -22,3 +22,60 @@
 @media(max-width:800px){.connect .hero-ribbon-visual{min-height:370px!important;transform:none!important}.connect .ribbon-caption{inset:auto 18px 19px}.connect .ribbon-caption strong{font-size:40px!important}}
 @media(max-width:600px){.connect .hero-ribbon-visual{min-height:340px!important;background-position:center!important}.connect .ribbon-caption strong{font-size:36px!important}}
 @media(prefers-reduced-motion:reduce){.connect .hero-ribbon-visual,.connect .ribbon-glow,.connect .ribbon-orbit{transition:none!important}.connect .hero-ribbon-visual:after{animation:none!important}}
+
+/* Free CSS-driven 3D motion background across the complete hero section */
+.connect .hero{
+  position:relative;isolation:isolate;overflow:hidden;
+  min-height:clamp(650px,78vh,900px);
+  display:flex;align-items:center;
+  background:#020817!important;
+}
+.connect .hero:before{
+  content:"";position:absolute;inset:-12%;z-index:0;pointer-events:none;
+  background:
+    linear-gradient(90deg,rgba(2,8,23,.92) 0%,rgba(2,8,23,.73) 42%,rgba(2,8,23,.22) 100%),
+    url("/images/hero-ribbons.svg") center 46%/cover no-repeat;
+  transform:perspective(1200px) translate3d(0,0,0) scale(1.08) rotateX(0deg);
+  transform-origin:center;animation:mct-hero-cinematic 24s ease-in-out infinite alternate;
+  will-change:transform,background-position;
+}
+.connect .hero:after{
+  content:"";position:absolute;inset:-25%;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(circle at 22% 34%,rgba(91,194,255,.24),transparent 25%),
+    radial-gradient(circle at 76% 58%,rgba(255,25,79,.24),transparent 27%),
+    radial-gradient(circle at 52% 82%,rgba(226,246,255,.12),transparent 24%),
+    radial-gradient(rgba(255,255,255,.78) .8px,transparent 1.4px);
+  background-size:auto,auto,auto,46px 52px;
+  opacity:.7;filter:blur(.15px);
+  animation:mct-hero-particles 34s linear infinite;
+}
+.connect .hero-grid{
+  position:relative;z-index:1;width:min(1140px,calc(100% - 40px));
+  grid-template-columns:minmax(0,1fr);gap:0;
+  padding-block:clamp(80px,12vh,150px);
+}
+.connect .hero-grid>div{max-width:740px}
+.connect .hero h1{max-width:760px;text-shadow:0 5px 30px rgba(0,0,0,.45)}
+.connect .hero p{max-width:650px;text-shadow:0 3px 18px rgba(0,0,0,.45)}
+.connect .hero .hero-actions{position:relative;z-index:2}
+@keyframes mct-hero-cinematic{
+  0%{transform:perspective(1200px) translate3d(-1.2%,1%,0) scale(1.08) rotateX(1deg) rotateY(-1deg);background-position:48% 44%}
+  50%{transform:perspective(1200px) translate3d(1.2%,-.6%,0) scale(1.15) rotateX(-1deg) rotateY(1.2deg);background-position:53% 50%}
+  100%{transform:perspective(1200px) translate3d(-.5%,-1%,0) scale(1.1) rotateX(.8deg) rotateY(-.7deg);background-position:50% 55%}
+}
+@keyframes mct-hero-particles{
+  0%{transform:translate3d(-1.5%,1%,0) rotate(0deg);background-position:0 0,0 0,0 0,0 0}
+  50%{transform:translate3d(1.5%,-1%,0) rotate(2deg);background-position:0 0,0 0,0 0,70px 85px}
+  100%{transform:translate3d(-1.5%,1%,0) rotate(0deg);background-position:0 0,0 0,0 0,140px 170px}
+}
+@media(max-width:800px){
+ .connect .hero{min-height:690px}
+ .connect .hero:before{background:
+  linear-gradient(90deg,rgba(2,8,23,.84),rgba(2,8,23,.52)),
+  url("/images/hero-ribbons.svg") center/cover no-repeat}
+ .connect .hero-grid{padding-block:90px}
+}
+@media(prefers-reduced-motion:reduce){
+ .connect .hero:before,.connect .hero:after{animation:none!important;transform:none!important}
+}
