@@ -1,0 +1,84 @@
+/* MCT cinematic enhancement layer — additive only; hero video and card artwork remain intact */
+:root{
+  --mct-motion-fast:180ms;
+  --mct-motion:420ms;
+  --mct-ease:cubic-bezier(.2,.75,.25,1);
+  --mct-crimson:#cf1934;
+  --mct-gold:#c9a66e;
+}
+html{scroll-behavior:smooth;scroll-padding-top:104px}
+body{overflow-x:clip}
+.mct-scroll-progress{position:fixed;inset:0 auto auto 0;z-index:9999;width:100%;height:3px;pointer-events:none;background:rgba(207,25,52,.12)}
+.mct-scroll-progress span{display:block;width:100%;height:100%;background:linear-gradient(90deg,#8e1731,var(--mct-crimson),#d7b779);transform:scaleX(0);transform-origin:left center;will-change:transform;box-shadow:0 0 12px rgba(207,25,52,.35)}
+.connect .nav{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.connect .navlinks a{position:relative;transition:color var(--mct-motion-fast) ease}
+.connect .navlinks a:after{content:"";position:absolute;left:0;right:100%;bottom:-9px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--mct-crimson),var(--mct-gold));transition:right var(--mct-motion) var(--mct-ease)}
+.connect .navlinks a:hover:after,.connect .navlinks a:focus-visible:after{right:0}
+.connect .btn,.connect .navbtn,.connect .instagram-cta,.connect .grievance-whatsapp{
+  position:relative;isolation:isolate;overflow:hidden;
+  transition:transform var(--mct-motion) var(--mct-ease),box-shadow var(--mct-motion) ease,background-color var(--mct-motion) ease;
+}
+.connect .btn:before,.connect .navbtn:before,.connect .instagram-cta:before{
+  content:"";position:absolute;inset:-1px;z-index:-1;pointer-events:none;
+  background:linear-gradient(112deg,transparent 22%,rgba(255,255,255,.28) 48%,transparent 72%);
+  transform:translateX(-125%);transition:transform 650ms var(--mct-ease)
+}
+.connect .btn:hover:before,.connect .navbtn:hover:before,.connect .instagram-cta:hover:before{transform:translateX(125%)}
+.connect .btn:hover,.connect .navbtn:hover,.connect .instagram-cta:hover{transform:translateY(-3px);box-shadow:0 13px 28px rgba(7,25,48,.2)}
+.connect .card,.connect .notice-card,.connect .stat,.connect .step,.connect .featurebox,
+.connect .support-panel,.connect .grievance-aside,.connect .chairman-card,
+.connect .union-introduction,.connect .union-objectives{
+  transform-style:preserve-3d;backface-visibility:hidden;
+  transition:transform var(--mct-motion) var(--mct-ease),box-shadow var(--mct-motion) ease,border-color var(--mct-motion) ease,background-position var(--mct-motion) ease;
+}
+.connect .card,.connect .notice-card,.connect .stat,.connect .step{
+  box-shadow:0 1px 0 rgba(255,255,255,.86) inset,0 8px 18px rgba(5,25,48,.07),0 22px 44px rgba(5,25,48,.065);
+}
+.connect .card:after,.connect .notice-card:after,.connect .stat:after,.connect .step:after{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;border-radius:inherit;
+  background:linear-gradient(135deg,rgba(255,255,255,.2),transparent 34%,rgba(201,166,110,.055) 100%);
+  opacity:.55;transition:opacity var(--mct-motion) ease
+}
+.connect .card>* ,.connect .notice-card>* ,.connect .stat>* ,.connect .step>*{position:relative;z-index:1}
+.connect a.card:hover,.connect .card:focus-within,.connect .notice-card:hover{
+  transform:perspective(1100px) translateY(-8px) rotateX(1deg) rotateY(-.55deg);
+  box-shadow:0 2px 0 rgba(255,255,255,.9) inset,0 18px 34px rgba(5,25,48,.13),0 30px 58px rgba(146,20,49,.11),0 0 0 1px rgba(201,166,110,.16)
+}
+.connect a.card:hover:after,.connect .notice-card:hover:after{opacity:1}
+.connect a.card:hover{background-position:center,96% center}
+.connect .stat:hover,.connect .step:hover{transform:perspective(1000px) translateY(-5px) rotateX(.7deg);box-shadow:0 18px 34px rgba(5,25,48,.13),0 0 22px rgba(207,25,52,.075)}
+.connect .featurebox:hover,.connect .support-panel:hover,.connect .grievance-aside:hover{
+  transform:perspective(1100px) translateY(-5px) rotateX(.6deg);
+  box-shadow:0 25px 52px rgba(4,20,40,.24),0 0 25px rgba(207,25,52,.13)
+}
+.connect .featurebox:hover{background-position:center,96% center}
+.connect .card-symbol,.connect .section-symbol,.connect .service-art{transition:transform var(--mct-motion) var(--mct-ease),filter var(--mct-motion) ease,box-shadow var(--mct-motion) ease}
+.connect a.card:hover .card-symbol,.connect .notice-card:hover .service-art{transform:translateY(-4px) rotate(-4deg) scale(1.055);filter:drop-shadow(0 8px 12px rgba(7,25,48,.2))}
+.connect .sectionhead h2{position:relative}
+.connect .sectionhead h2:after{content:"";display:block;width:54px;height:2px;margin-top:17px;background:linear-gradient(90deg,var(--mct-crimson),var(--mct-gold));transform-origin:left;transition:width 550ms var(--mct-ease)}
+.connect [data-reveal].is-visible .sectionhead h2:after{width:86px}
+.connect [data-reveal].is-visible .cards>*{animation:mct-card-arrive 680ms var(--mct-ease) both}
+.connect [data-reveal].is-visible .cards>*:nth-child(2){animation-delay:75ms}
+.connect [data-reveal].is-visible .cards>*:nth-child(3){animation-delay:145ms}
+.connect [data-reveal].is-visible .cards>*:nth-child(4){animation-delay:215ms}
+.connect [data-reveal].is-visible .cards>*:nth-child(5){animation-delay:285ms}
+@keyframes mct-card-arrive{from{opacity:.55;transform:translateY(16px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+@supports(animation-timeline:view()){
+  .connect .innerhero,.connect .sectionhead{animation:mct-editorial-enter linear both;animation-timeline:view();animation-range:entry 0% entry 32%}
+  @keyframes mct-editorial-enter{from{opacity:.72;translate:0 16px}to{opacity:1;translate:0 0}}
+}
+@media(max-width:800px){
+  .connect .card,.connect .notice-card,.connect .stat,.connect .step,.connect .featurebox{transform:none}
+  .connect .card:after,.connect .notice-card:after{opacity:.35}
+}
+@media(hover:none){
+  .connect a.card:hover,.connect .notice-card:hover,.connect .featurebox:hover,.connect .support-panel:hover,.connect .grievance-aside:hover{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .mct-scroll-progress{display:none}
+  .connect .navlinks a:after,.connect .btn:before,.connect .navbtn:before,.connect .instagram-cta:before{display:none}
+  .connect .btn,.connect .navbtn,.connect .instagram-cta,.connect .card,.connect .notice-card,.connect .stat,.connect .step,.connect .featurebox,.connect .support-panel,.connect .grievance-aside,.connect .card-symbol,.connect .section-symbol,.connect .service-art{transition:none!important;animation:none!important}
+  .connect a.card:hover,.connect .card:focus-within,.connect .notice-card:hover,.connect .stat:hover,.connect .step:hover,.connect .featurebox:hover{transform:none!important}
+  .connect [data-reveal]{opacity:1!important;transform:none!important}
+}
