@@ -10,14 +10,18 @@ export default function HeroMotion({ children, className = "" }: { children: Rea
     const rect = ref.current.getBoundingClientRect();
     const x = (event.clientX - rect.left) / rect.width - 0.5;
     const y = (event.clientY - rect.top) / rect.height - 0.5;
-    ref.current.style.setProperty("--hero-x", `${x.toFixed(3)}`);
-    ref.current.style.setProperty("--hero-y", `${y.toFixed(3)}`);
+    ref.current.style.setProperty("--hero-tilt-y", `${(x * 4).toFixed(2)}deg`);
+    ref.current.style.setProperty("--hero-glow-x", `${((x + 0.5) * 100).toFixed(1)}%`);
+    ref.current.style.setProperty("--hero-tilt-x", `${(-y * 3).toFixed(2)}deg`);
+    ref.current.style.setProperty("--hero-glow-y", `${((y + 0.5) * 100).toFixed(1)}%`);
   }
 
   function reset() {
     if (!ref.current) return;
-    ref.current.style.setProperty("--hero-x", "0");
-    ref.current.style.setProperty("--hero-y", "0");
+    ref.current.style.setProperty("--hero-tilt-x", "0deg");
+    ref.current.style.setProperty("--hero-tilt-y", "0deg");
+    ref.current.style.setProperty("--hero-glow-x", "50%");
+    ref.current.style.setProperty("--hero-glow-y", "50%");
   }
 
   return (
