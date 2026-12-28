@@ -499,3 +499,96 @@
   .connect .cards>.card .card-symbol,.connect .featurebox .service-art,
   .connect .chairman-avatar,.connect .section-symbol{transition:none!important;transform:none!important}
 }
+
+
+/* Voluum-inspired long-form scroll storytelling, adapted to MCT. */
+.connect{scroll-behavior:smooth;scroll-padding-top:92px}
+.connect:after{
+  content:"";position:fixed;z-index:1000;top:0;left:0;width:100%;height:3px;
+  transform-origin:left center;transform:scaleX(0);
+  background:linear-gradient(90deg,#d9234b,#f5a6b7 48%,#e5c58e);
+  box-shadow:0 0 12px rgba(217,35,75,.45);
+  pointer-events:none;
+}
+@supports(animation-timeline:scroll()){
+  .connect:after{animation:mct-reading-progress linear both;animation-timeline:scroll(root block)}
+}
+@keyframes mct-reading-progress{to{transform:scaleX(1)}}
+.connect .section:not(.hero){overflow:clip}
+.connect .section:not(.hero)>.wrap{position:relative}
+.connect .section:not(.hero) .sectionhead{
+  max-width:850px;margin-inline:auto;text-align:center;
+}
+.connect .section:not(.hero) .sectionhead>p{max-width:650px;margin-inline:auto}
+.connect .section:not(.hero) .sectionhead .section-symbol{margin-inline:auto}
+.connect .section:not(.hero) .cards{align-items:stretch}
+.connect .section:not(.hero) .cards>.card{
+  transform-origin:center center;
+  will-change:transform,opacity;
+}
+.connect .section:not(.hero) .cards>.card:nth-child(3n+1){--mct-card-entry-x:-22px}
+.connect .section:not(.hero) .cards>.card:nth-child(3n+2){--mct-card-entry-x:0px}
+.connect .section:not(.hero) .cards>.card:nth-child(3n){--mct-card-entry-x:22px}
+@supports(animation-timeline:view()){
+  .connect .section:not(.hero) .cards>.card{
+    animation:mct-story-card linear both;
+    animation-timeline:view();
+    animation-range:entry 0% cover 38%;
+  }
+  .connect .union-layout article:first-child{
+    animation:mct-story-left linear both;
+    animation-timeline:view();
+    animation-range:entry 0% cover 42%;
+  }
+  .connect .union-layout article:last-child{
+    animation:mct-story-right linear both;
+    animation-timeline:view();
+    animation-range:entry 0% cover 42%;
+  }
+  .connect .instagram-inner{
+    animation:mct-story-focus linear both;
+    animation-timeline:view();
+    animation-range:entry 0% cover 45%;
+  }
+}
+@keyframes mct-story-card{
+  from{opacity:.35;transform:translate3d(var(--mct-card-entry-x),46px,-35px) rotateX(7deg) scale(.96);filter:blur(2px)}
+  to{opacity:1;transform:translate3d(0,0,0) rotateX(0) scale(1);filter:blur(0)}
+}
+@keyframes mct-story-left{
+  from{opacity:.35;transform:translate3d(-42px,30px,-25px) rotateY(5deg)}
+  to{opacity:1;transform:translate3d(0,0,0) rotateY(0)}
+}
+@keyframes mct-story-right{
+  from{opacity:.35;transform:translate3d(42px,30px,-25px) rotateY(-5deg)}
+  to{opacity:1;transform:translate3d(0,0,0) rotateY(0)}
+}
+@keyframes mct-story-focus{
+  from{opacity:.45;transform:translateY(36px) scale(.96);filter:blur(3px)}
+  to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}
+}
+.connect .section:not(.hero):before{
+  content:"";position:absolute;z-index:0;pointer-events:none;
+  width:min(48vw,600px);height:min(48vw,600px);left:-25%;top:12%;
+  border-radius:50%;border:1px solid rgba(36,91,137,.07);
+  box-shadow:0 0 0 35px rgba(36,91,137,.018),0 0 0 75px rgba(36,91,137,.012);
+}
+.connect .section.alt:before{left:auto;right:-25%;border-color:rgba(217,35,75,.07)}
+.connect .section:not(.hero)>.wrap{z-index:1}
+.connect .section:not(.hero) .sectionhead h2{max-width:17ch;margin-inline:auto;text-wrap:balance}
+.connect .section:not(.hero) .sectionhead p{text-wrap:pretty}
+.connect .hero{scroll-margin-top:0}
+@media(max-width:800px){
+  .connect{scroll-padding-top:76px}
+  .connect .section:not(.hero) .sectionhead{text-align:left;margin-inline:0}
+  .connect .section:not(.hero) .sectionhead .section-symbol{margin-inline:0}
+  .connect .section:not(.hero) .sectionhead h2{margin-inline:0}
+}
+@media(prefers-reduced-motion:reduce){
+  .connect{scroll-behavior:auto}
+  .connect:after{display:none}
+  .connect .section:not(.hero) .cards>.card,
+  .connect .union-layout article:first-child,
+  .connect .union-layout article:last-child,
+  .connect .instagram-inner{animation:none!important;filter:none!important}
+}
