@@ -155,3 +155,64 @@
  .connect a.card,.connect .notice-card,.connect .navbtn,.connect .btn,.connect .hero-art{transition:none!important}
  .connect a.card:hover,.connect .notice-card:hover,.connect .hero-art:hover{transform:none!important}
 }
+
+
+/* Interactive 3D hero: the entire hero composition responds to pointer movement. */
+.connect .hero-motion-wrap{
+  --hero-tilt-x:0deg;
+  --hero-tilt-y:0deg;
+  --hero-glow-x:50%;
+  --hero-glow-y:50%;
+  position:relative;
+  transform-style:preserve-3d;
+  perspective:1200px;
+  transition:transform .22s cubic-bezier(.2,.7,.2,1);
+  transform:rotateX(var(--hero-tilt-x)) rotateY(var(--hero-tilt-y));
+}
+.connect .hero-motion-wrap:before{
+  content:"";
+  position:absolute;
+  z-index:0;
+  inset:-30px -5%;
+  pointer-events:none;
+  opacity:.85;
+  background:radial-gradient(ellipse at var(--hero-glow-x) var(--hero-glow-y),rgba(226,42,81,.18),transparent 38%);
+  transition:background-position .12s ease;
+}
+.connect .hero-motion-wrap>*{position:relative;z-index:1}
+.connect .hero-motion-wrap>div:first-child{
+  transform:translateZ(28px);
+  transform-style:preserve-3d;
+}
+.connect .hero-motion-wrap .hero-art{
+  transform:translateZ(48px) perspective(900px) rotateY(-5deg);
+  transition:box-shadow .3s ease,filter .3s ease;
+  will-change:transform;
+}
+.connect .hero-motion-wrap .hero-art:hover{
+  filter:saturate(1.12) brightness(1.06);
+  box-shadow:0 32px 70px rgba(1,12,29,.42),0 0 38px rgba(225,42,81,.13)!important;
+}
+.connect .hero-motion-wrap .ribbon-glow{transform:translateZ(14px)}
+@media(max-width:800px){
+  .connect .hero-motion-wrap{perspective:900px}
+  .connect .hero-motion-wrap>div:first-child{transform:translateZ(12px)}
+  .connect .hero-motion-wrap .hero-art{transform:translateZ(20px)!important}
+}
+@media(hover:none){
+  .connect .hero-motion-wrap{animation:mct-hero-float 7s ease-in-out infinite}
+  .connect .hero-motion-wrap:before{animation:mct-hero-glow 9s ease-in-out infinite alternate}
+}
+@keyframes mct-hero-float{
+  0%,100%{transform:translateY(0) rotateX(0deg)}
+  50%{transform:translateY(-5px) rotateX(.35deg)}
+}
+@keyframes mct-hero-glow{
+  from{opacity:.45;transform:translate3d(-1%,0,0)}
+  to{opacity:1;transform:translate3d(1%,0,0)}
+}
+@media(prefers-reduced-motion:reduce){
+  .connect .hero-motion-wrap,.connect .hero-motion-wrap:before,.connect .hero-motion-wrap .hero-art{
+    animation:none!important;transition:none!important;transform:none!important;
+  }
+}
