@@ -488,3 +488,12 @@
  .connect [data-reveal],.connect .notice-card,.connect .featurebox,.connect .menu-glyph i{transition:none!important;animation:none!important;transform:none!important}
  .connect [data-reveal]{opacity:1!important}
 }
+
+
+/* Production hero background video */
+.connect .hero{position:relative;isolation:isolate;overflow:hidden;background:#061426}
+.connect .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:65% center;z-index:0;pointer-events:none}
+.connect .hero:after{z-index:1;background:linear-gradient(90deg,rgba(3,15,30,.94) 0%,rgba(5,22,42,.82) 48%,rgba(8,24,43,.54) 100%),linear-gradient(0deg,rgba(5,15,29,.3),rgba(5,15,29,.16))}
+.connect .hero .wrap{position:relative;z-index:2}
+@media(max-width:800px){.connect .hero-video{object-position:65% center}.connect .hero:after{background:linear-gradient(90deg,rgba(3,15,30,.88),rgba(5,22,42,.65)),linear-gradient(0deg,rgba(5,15,29,.28),rgba(5,15,29,.18))}}
+@media(prefers-reduced-motion:reduce){.connect .hero-video{display:none}}
