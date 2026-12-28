@@ -497,3 +497,21 @@
 .connect .hero .wrap{position:relative;z-index:2}
 @media(max-width:800px){.connect .hero-video{object-position:65% center}.connect .hero:after{background:linear-gradient(90deg,rgba(3,15,30,.88),rgba(5,22,42,.65)),linear-gradient(0deg,rgba(5,15,29,.28),rgba(5,15,29,.18))}}
 @media(prefers-reduced-motion:reduce){.connect .hero-video{display:none}}
+
+
+/* Shared scales artwork for content cards — homepage hero intentionally excluded */
+.connect .card,
+.connect .notice-card,
+.connect .stat,
+.connect .step,
+.connect .support-panel,
+.connect .grievance-aside{
+  background:
+    linear-gradient(90deg,rgba(255,255,255,.94) 0%,rgba(255,255,255,.86) 58%,rgba(255,255,255,.66) 100%),
+    url("/images/mct-card-bg-scales.jpg") right center / cover no-repeat;
+}
+.connect .featurebox{
+  background:
+    linear-gradient(90deg,rgba(5,24,47,.88) 0%,rgba(7,31,58,.78) 58%,rgba(8,27,48,.58) 100%),
+    url("/images/mct-card-bg-scales.jpg") right center / cover no-repeat;
+}
