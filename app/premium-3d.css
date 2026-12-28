@@ -592,3 +592,123 @@
   .connect .union-layout article:last-child,
   .connect .instagram-inner{animation:none!important;filter:none!important}
 }
+
+
+/* Bracadale Books-inspired legal heritage refinement for MCT.
+   Preserve MCT navy/crimson identity; borrow the editorial contrast,
+   restrained antique-gold detailing and bookish reading surfaces. */
+.connect{
+  --mct-antique-gold:#c5a36a;
+  --mct-warm-paper:#f4f0e8;
+  --mct-ink:#101b2a;
+}
+.connect .eyebrow,
+.connect .num,
+.connect .sectionhead .eyebrow,
+.connect .notice-category{
+  letter-spacing:.16em;
+}
+.connect .hero h1,
+.connect .sectionhead h2,
+.connect .chairman-copy h2,
+.connect .feature h2,
+.connect .college-brief h2,
+.connect .instagram-copy h2{
+  font-family:Georgia,"Times New Roman",serif!important;
+  font-weight:600!important;
+  letter-spacing:-.045em!important;
+}
+.connect .hero h1{
+  text-wrap:balance;
+  text-shadow:0 8px 34px rgba(0,0,0,.16);
+}
+.connect .sectionhead .eyebrow,
+.connect .feature-eyebrow,
+.connect .chairman-copy .eyebrow{
+  color:var(--mct-antique-gold)!important;
+}
+.connect .sectionhead .section-symbol{
+  color:var(--mct-antique-gold);
+  border-color:rgba(197,163,106,.42)!important;
+  box-shadow:0 0 0 5px rgba(197,163,106,.07),0 10px 24px rgba(5,20,38,.12);
+}
+.connect .sectionhead h2:after{
+  content:"";
+  display:block;
+  width:54px;
+  height:1px;
+  margin:17px auto 0;
+  background:linear-gradient(90deg,transparent,var(--mct-antique-gold),transparent);
+  opacity:.9;
+}
+.connect .section:not(.hero) .sectionhead{
+  margin-bottom:clamp(28px,4vw,48px);
+}
+.connect .section.alt{
+  background:
+    radial-gradient(ellipse at 12% 18%,rgba(197,163,106,.07),transparent 38%),
+    linear-gradient(180deg,rgba(8,25,45,.985),rgba(11,31,52,.97))!important;
+}
+.connect .section.alt .sectionhead h2,
+.connect .section.alt .sectionhead p{
+  color:#f4f0e8;
+}
+.connect .section.alt .sectionhead p{opacity:.78}
+.connect .section:not(.alt):not(.hero){
+  background:
+    radial-gradient(ellipse at 88% 12%,rgba(197,163,106,.08),transparent 34%),
+    linear-gradient(180deg,#f7f5f0,#f0eee8)!important;
+}
+.connect .section:not(.alt):not(.hero) .sectionhead h2{color:#13243a}
+.connect .section:not(.alt):not(.hero) .sectionhead p{color:#536174}
+.connect .section:not(.hero) .cards>.card,
+.connect .notice-card,
+.connect .union-layout article,
+.connect .chairman-card,
+.connect .featurebox{
+  border:1px solid rgba(197,163,106,.25)!important;
+}
+.connect .section:not(.alt):not(.hero) .cards>.card,
+.connect .section:not(.alt):not(.hero) .notice-card{
+  background:linear-gradient(145deg,rgba(255,255,255,.98),rgba(244,240,232,.96))!important;
+  box-shadow:0 18px 44px rgba(17,34,52,.08),inset 0 1px rgba(255,255,255,.9)!important;
+}
+.connect .section:not(.alt):not(.hero) .cards>.card .num,
+.connect .section:not(.alt):not(.hero) .notice-date{
+  color:#9a7743;
+}
+.connect .cards>.card h3,
+.connect .notice-card h3,
+.connect .union-layout article h3{
+  font-family:Georgia,"Times New Roman",serif;
+  letter-spacing:-.025em;
+}
+.connect .section.alt .cards>.card{
+  background:linear-gradient(145deg,rgba(17,39,63,.97),rgba(26,46,65,.94))!important;
+  border-color:rgba(197,163,106,.32)!important;
+}
+.connect .section.alt .cards>.card h3,
+.connect .section.alt .cards>.card p{color:#f4f0e8}
+.connect .section.alt .cards>.card .num{color:#d8bd8d}
+.connect .btn,
+.connect .grievance-whatsapp,
+.connect .instagram-cta{
+  border-color:rgba(197,163,106,.55)!important;
+}
+.connect .footer{
+  background:
+    radial-gradient(ellipse at 82% 12%,rgba(197,163,106,.1),transparent 35%),
+    linear-gradient(135deg,#080f1c,#101d30 60%,#241626)!important;
+  border-top:1px solid rgba(197,163,106,.35);
+}
+.connect .footer .logo span{color:#d6bd91}
+.connect .footer .footerbottom{border-top-color:rgba(197,163,106,.2)}
+.connect .hero .eyebrow{color:#d8bd8d}
+.connect .hero .btn{box-shadow:0 10px 28px rgba(3,12,24,.22)}
+@media(max-width:800px){
+  .connect .sectionhead h2:after{margin:13px 0 0}
+  .connect .section:not(.alt):not(.hero){background:#f4f1eb!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .connect .sectionhead h2:after{transition:none}
+}
