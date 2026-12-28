@@ -73,7 +73,7 @@
   background:linear-gradient(90deg,transparent,rgba(255,255,255,.12),transparent);
   transform:skewX(-18deg);animation:mct-3d-sheen 8s ease-in-out infinite!important;
 }
-.connect .hero-art>*{position:relative;z-index:1;transform:translateZ(28px)}
+.connect .hero-art:not(.mct-legal-world)>*{position:relative;z-index:1;transform:translateZ(28px)}
 @media(hover:hover){.connect .hero-art:hover{transform:perspective(1100px) rotateY(-3deg) rotateX(1deg) translateY(-7px)!important;box-shadow:30px 34px 0 -17px rgba(215,36,76,.5),0 45px 90px rgba(0,0,0,.44),inset 0 1px 0 rgba(255,255,255,.25)!important}}
 .connect .section{position:relative;padding-block:clamp(70px,8vw,105px)!important}
 .connect .section.alt{background:linear-gradient(145deg,#eaf0f7,#f7f8fb 55%,#f2eaf0)!important}
