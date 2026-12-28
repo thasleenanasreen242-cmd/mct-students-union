@@ -216,3 +216,94 @@
     animation:none!important;transition:none!important;transform:none!important;
   }
 }
+
+
+/* Scroll-linked 3D depth: sections and content rise into view with perspective. */
+.connect .section:not(.hero){
+  perspective:1100px;
+  transform-style:preserve-3d;
+}
+.connect .section:not(.hero)>.wrap{
+  transform-style:preserve-3d;
+}
+.connect .sectionhead,
+.connect .union-layout article,
+.connect .chairman-card,
+.connect .featurebox,
+.connect .notice-card,
+.connect #quick-access a.card,
+.connect .instagram-inner{
+  transform-style:preserve-3d;
+  backface-visibility:hidden;
+  transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s ease;
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .connect #quick-access a.card:hover,
+  .connect .notice-card:hover,
+  .connect .union-layout article:hover{
+    transform:translateY(-7px) rotateX(2deg) rotateY(-1deg)!important;
+    box-shadow:0 28px 55px rgba(4,24,46,.2)!important;
+  }
+}
+@supports (animation-timeline:view()){
+  .connect .section:not(.hero)>.wrap{
+    animation:mct-section-arrive linear both;
+    animation-timeline:view();
+    animation-range:entry 0% cover 34%;
+  }
+  .connect .sectionhead{
+    animation:mct-heading-depth linear both;
+    animation-timeline:view();
+    animation-range:entry 0% cover 28%;
+  }
+  .connect #quick-access a.card,
+  .connect .notice-card,
+  .connect .union-layout article,
+  .connect .chairman-card,
+  .connect .featurebox,
+  .connect .instagram-inner{
+    animation:mct-card-depth linear both;
+    animation-timeline:view();
+    animation-range:entry 0% cover 32%;
+  }
+  .connect #quick-access a.card:nth-child(even),
+  .connect .notice-card:nth-child(even),
+  .connect .union-layout article:nth-child(even){
+    animation-name:mct-card-depth-alt;
+  }
+}
+@keyframes mct-section-arrive{
+  0%{opacity:.72;transform:translate3d(0,42px,0) rotateX(3deg)}
+  55%{opacity:1;transform:translate3d(0,0,0) rotateX(0deg)}
+  100%{opacity:1;transform:translate3d(0,0,0) rotateX(0deg)}
+}
+@keyframes mct-heading-depth{
+  0%{opacity:.7;transform:translate3d(0,25px,35px) rotateX(5deg)}
+  100%{opacity:1;transform:translate3d(0,0,0) rotateX(0deg)}
+}
+@keyframes mct-card-depth{
+  0%{opacity:.68;transform:translate3d(0,38px,-25px) rotateX(8deg) scale(.97)}
+  65%,100%{opacity:1;transform:translate3d(0,0,0) rotateX(0deg) scale(1)}
+}
+@keyframes mct-card-depth-alt{
+  0%{opacity:.68;transform:translate3d(0,38px,-25px) rotateY(-6deg) rotateX(6deg) scale(.97)}
+  65%,100%{opacity:1;transform:translate3d(0,0,0) rotateY(0deg) rotateX(0deg) scale(1)}
+}
+@media(max-width:800px){
+  .connect .section:not(.hero){perspective:800px}
+  .connect #quick-access a.card,.connect .notice-card{backface-visibility:visible}
+}
+@media(prefers-reduced-motion:reduce){
+  .connect .section:not(.hero)>.wrap,
+  .connect .sectionhead,
+  .connect #quick-access a.card,
+  .connect .notice-card,
+  .connect .union-layout article,
+  .connect .chairman-card,
+  .connect .featurebox,
+  .connect .instagram-inner{
+    animation:none!important;
+    transform:none!important;
+    transition:none!important;
+  }
+}
