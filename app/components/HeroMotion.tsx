@@ -1,11 +1,11 @@
 "use client";
 
-import { useRef } from "react";
+import { useRef, type ReactNode, type PointerEvent } from "react";
 
-export default function HeroMotion({ children, className = "" }: { children: React.ReactNode; className?: string }) {
+export default function HeroMotion({ children, className = "" }: { children: ReactNode; className?: string }) {
   const ref = useRef<HTMLDivElement>(null);
 
-  function move(event: React.PointerEvent<HTMLDivElement>) {
+  function move(event: PointerEvent<HTMLDivElement>) {
     if (event.pointerType === "touch" || !ref.current) return;
     const rect = ref.current.getBoundingClientRect();
     const x = (event.clientX - rect.left) / rect.width - 0.5;
