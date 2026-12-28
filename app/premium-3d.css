@@ -1,0 +1,157 @@
+/* MCT premium 3D visual refresh — navy and crimson identity preserved. */
+.connect{
+  --mct-ink:#091b31;
+  --mct-navy:#071a31;
+  --mct-blue:#123a5d;
+  --mct-crimson:#d9234b;
+  --mct-rose:#f05a78;
+  --mct-glass:rgba(255,255,255,.075);
+  --mct-edge:rgba(174,203,232,.2);
+  background:#f4f6fa;
+  color:var(--mct-ink);
+}
+.connect .nav{
+  background:linear-gradient(110deg,rgba(5,18,36,.98),rgba(13,43,70,.97) 62%,rgba(76,25,48,.97))!important;
+  border-bottom:1px solid rgba(255,255,255,.14)!important;
+  box-shadow:0 14px 38px rgba(3,13,29,.24)!important;
+  backdrop-filter:blur(22px)!important;
+}
+.connect .navinner{min-height:82px}
+.connect .union-identity img{filter:drop-shadow(0 5px 12px rgba(0,0,0,.28))}
+.connect .navlinks a{border-radius:12px!important;transition:background .25s ease,color .25s ease,transform .25s ease!important}
+.connect .navlinks a:hover{background:rgba(255,255,255,.09)!important;transform:translateY(-2px)}
+.connect .navbtn,.connect .btn{
+  border:1px solid rgba(255,255,255,.2)!important;
+  border-radius:13px!important;
+  background:linear-gradient(135deg,#ed3158,#a9163a)!important;
+  box-shadow:0 9px 22px rgba(176,19,57,.28),inset 0 1px 0 rgba(255,255,255,.28)!important;
+  transition:transform .25s ease,box-shadow .25s ease,filter .25s ease!important;
+}
+.connect .navbtn:hover,.connect .btn:hover{transform:translateY(-3px)!important;box-shadow:0 15px 30px rgba(176,19,57,.36),inset 0 1px 0 rgba(255,255,255,.3)!important;filter:saturate(1.12)}
+.connect .hero{
+  position:relative;isolation:isolate;overflow:hidden;
+  padding-block:clamp(82px,9vw,132px)!important;
+  background:
+    radial-gradient(ellipse at 78% 18%,rgba(211,36,76,.3),transparent 34%),
+    radial-gradient(ellipse at 13% 92%,rgba(36,110,170,.26),transparent 42%),
+    linear-gradient(118deg,#06152a 0%,#0b2b4a 52%,#241d39 100%)!important;
+}
+.connect .hero:before{
+  content:"";position:absolute;inset:-30%;z-index:-1;pointer-events:none;
+  background-image:linear-gradient(rgba(185,211,238,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(185,211,238,.055) 1px,transparent 1px);
+  background-size:54px 54px;transform:perspective(700px) rotateX(58deg) scale(1.5);
+  transform-origin:center bottom;mask-image:linear-gradient(to bottom,transparent 5%,#000 55%,transparent 100%);
+  animation:mct-3d-grid 28s linear infinite;
+}
+.connect .hero:after{
+  content:"";position:absolute;z-index:-1;pointer-events:none;
+  width:420px;height:420px;right:4%;top:5%;border-radius:50%;
+  border:1px solid rgba(244,190,207,.12);
+  box-shadow:0 0 0 35px rgba(255,255,255,.018),0 0 0 75px rgba(255,255,255,.012),inset 0 0 70px rgba(226,36,79,.09);
+}
+.connect .hero-grid{position:relative;z-index:1;perspective:1400px;align-items:center;gap:clamp(35px,6vw,90px)}
+.connect .hero h1{color:#fff;text-shadow:0 8px 35px rgba(0,0,0,.22);letter-spacing:-.065em;line-height:1.02}
+.connect .hero p{color:#d0deeb;max-width:570px;line-height:1.8}
+.connect .hero-eyebrow{color:#ff9bb0!important}
+.connect .hero-art{
+  position:relative;isolation:isolate;overflow:hidden;
+  transform:perspective(1100px) rotateY(-8deg) rotateX(3deg);
+  transform-style:preserve-3d;
+  border:1px solid rgba(194,218,242,.32)!important;
+  border-radius:28px!important;
+  background:linear-gradient(145deg,rgba(14,52,82,.94),rgba(13,31,59,.96) 55%,rgba(102,27,56,.94))!important;
+  box-shadow:24px 28px 0 -17px rgba(215,36,76,.42),0 35px 75px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.23)!important;
+  transition:transform .55s cubic-bezier(.2,.75,.2,1),box-shadow .55s ease!important;
+}
+.connect .hero-art:before{
+  content:"";position:absolute;inset:-55%;z-index:0;pointer-events:none;
+  background:radial-gradient(ellipse at 30% 30%,rgba(103,180,232,.3),transparent 32%),radial-gradient(ellipse at 70% 70%,rgba(231,42,86,.32),transparent 35%);
+  animation:mct-3d-aurora 12s ease-in-out infinite alternate!important;
+}
+.connect .hero-art:after{
+  content:"";position:absolute;top:-30%;bottom:-30%;left:-60%;width:38%;z-index:0;pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.12),transparent);
+  transform:skewX(-18deg);animation:mct-3d-sheen 8s ease-in-out infinite!important;
+}
+.connect .hero-art>*{position:relative;z-index:1;transform:translateZ(28px)}
+@media(hover:hover){.connect .hero-art:hover{transform:perspective(1100px) rotateY(-3deg) rotateX(1deg) translateY(-7px)!important;box-shadow:30px 34px 0 -17px rgba(215,36,76,.5),0 45px 90px rgba(0,0,0,.44),inset 0 1px 0 rgba(255,255,255,.25)!important}}
+.connect .section{position:relative;padding-block:clamp(70px,8vw,105px)!important}
+.connect .section.alt{background:linear-gradient(145deg,#eaf0f7,#f7f8fb 55%,#f2eaf0)!important}
+.connect .sectionhead h2,.connect .college-brief h2,.connect .chairman-copy h2{letter-spacing:-.045em}
+.connect .section-symbol,.connect .card-symbol,.connect .service-art{
+  border:1px solid rgba(241,202,157,.55)!important;
+  background:linear-gradient(145deg,#09213e,#16456a 62%,#70213e)!important;
+  color:#f4d19b!important;
+  box-shadow:0 12px 25px rgba(7,27,52,.22),inset 0 1px 0 rgba(255,255,255,.2),inset 0 -9px 18px rgba(0,0,0,.12)!important;
+}
+.connect .section-symbol{transform:perspective(300px) rotateX(8deg)}
+.connect .cards{gap:clamp(15px,2vw,23px)!important}
+.connect a.card,.connect .notice-card,.connect .union-layout article,.connect .chairman-card,.connect .featurebox,.connect .stat{
+  position:relative;isolation:isolate;overflow:hidden;
+  border:1px solid rgba(125,153,184,.24)!important;
+  border-radius:22px!important;
+  box-shadow:0 16px 35px rgba(7,28,52,.09),0 3px 8px rgba(7,28,52,.035),inset 0 1px 0 rgba(255,255,255,.85)!important;
+  transition:transform .35s cubic-bezier(.2,.75,.2,1),box-shadow .35s ease,border-color .35s ease!important;
+}
+.connect a.card:before,.connect .notice-card:before{
+  content:"";position:absolute;inset:0 0 auto;height:3px;z-index:1;
+  background:linear-gradient(90deg,#e52a50,#f49aab,rgba(255,255,255,0));
+}
+.connect a.card:after{pointer-events:none}
+@media(hover:hover){
+ .connect a.card:hover,.connect .notice-card:hover{transform:translateY(-8px) perspective(900px) rotateX(1.5deg)!important;border-color:rgba(209,48,86,.42)!important;box-shadow:0 28px 55px rgba(7,28,52,.16),0 8px 18px rgba(7,28,52,.07),inset 0 1px 0 rgba(255,255,255,.9)!important}
+}
+.connect #quick-access a.card{
+  min-height:280px!important;padding:29px!important;
+  background:linear-gradient(145deg,#081e38 0%,#103b5e 62%,#351f3a 100%)!important;
+  border:1px solid rgba(174,203,232,.27)!important;
+  box-shadow:0 22px 42px rgba(6,25,48,.2),inset 0 1px 0 rgba(255,255,255,.16)!important;
+}
+.connect #quick-access a.card:nth-child(3n+2){background:linear-gradient(145deg,#0c2947,#243451 62%,#5b203d)!important}
+.connect #quick-access a.card:nth-child(3n){background:linear-gradient(145deg,#081e38,#16476a 60%,#7a203e)!important}
+.connect #quick-access a.card:after{color:rgba(255,255,255,.065)!important;text-shadow:0 5px 20px rgba(0,0,0,.12)}
+.connect #quick-access .card-symbol{transform:translateZ(22px);border-radius:16px!important}
+.connect #quick-access .card h3{letter-spacing:-.04em}
+.connect .union-layout article{padding:clamp(24px,3vw,42px)!important}
+.connect .union-introduction{background:linear-gradient(145deg,#fff,#f4f7fb)!important}
+.connect .union-objectives{background:linear-gradient(145deg,#081c35,#123d60 60%,#63223e)!important}
+.connect .chairman-card{background:linear-gradient(135deg,#edf3f9,#fff 55%,#f6edf1)!important;box-shadow:0 22px 50px rgba(7,28,52,.1),inset 0 1px 0 #fff!important}
+.connect .chairman-avatar{box-shadow:0 18px 35px rgba(5,25,47,.22);border:3px solid rgba(255,255,255,.85)}
+.connect .featurebox{background:linear-gradient(145deg,#071c35,#123f60 62%,#6d2140)!important;box-shadow:0 24px 48px rgba(5,25,47,.22),inset 0 1px 0 rgba(255,255,255,.2)!important}
+.connect .notice-card{background:linear-gradient(145deg,#fff,#f3f6fa)!important}
+.connect .notice-category{box-shadow:inset 0 1px 0 #fff,0 5px 12px rgba(153,25,57,.08)}
+.connect .instagram-strip{background:linear-gradient(120deg,#081c35,#143f61 65%,#63213f)!important}
+.connect .instagram-inner{border:1px solid rgba(255,255,255,.18);border-radius:24px;background:linear-gradient(135deg,rgba(255,255,255,.1),rgba(255,255,255,.035));box-shadow:0 22px 50px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.15);backdrop-filter:blur(14px)}
+.connect .footer{background:linear-gradient(120deg,#041326,#0b2d4b 65%,#4d1c36)!important}
+.connect .footer:before{border-color:rgba(255,255,255,.12);box-shadow:0 0 0 35px rgba(255,255,255,.025),0 0 0 75px rgba(255,255,255,.015)}
+.connect .footerlinks a{background:rgba(255,255,255,.055)!important;backdrop-filter:blur(8px);border-color:rgba(255,255,255,.13)!important}
+.connect .grievance-whatsapp{box-shadow:0 12px 25px rgba(9,32,57,.09)!important}
+@keyframes mct-3d-grid{from{background-position:0 0,0 0}to{background-position:54px 54px,54px 54px}}
+@keyframes mct-3d-aurora{from{transform:translate3d(-3%,2%,0) rotate(-5deg) scale(1);opacity:.55}to{transform:translate3d(7%,-5%,0) rotate(7deg) scale(1.16);opacity:.95}}
+@keyframes mct-3d-sheen{0%,25%{left:-60%}65%,100%{left:140%}}
+@media(max-width:800px){
+ .connect .hero{padding-block:68px 72px!important}
+ .connect .hero-grid{gap:34px}
+ .connect .hero-art{transform:perspective(900px) rotateY(-3deg)!important}
+ .connect .hero-art>*{transform:translateZ(12px)}
+ .connect .section{padding-block:66px!important}
+ .connect #quick-access a.card{min-height:245px!important;padding:24px!important}
+ .connect .chairman-card{gap:30px}
+}
+@media(max-width:600px){
+ .connect .hero{padding-block:55px 58px!important}
+ .connect .hero:after{width:250px;height:250px;right:-110px;top:0}
+ .connect .hero h1{font-size:clamp(37px,10.2vw,49px)!important;line-height:1.06}
+ .connect .hero p{font-size:14px!important}
+ .connect .hero-art{transform:none!important;border-radius:19px!important;box-shadow:10px 14px 0 -8px rgba(215,36,76,.4),0 20px 42px rgba(0,0,0,.3)!important}
+ .connect .hero-art>*{transform:none}
+ .connect .section{padding-block:55px!important}
+ .connect a.card,.connect .notice-card,.connect .union-layout article,.connect .chairman-card,.connect .featurebox{border-radius:17px!important}
+ .connect #quick-access a.card{min-height:225px!important;padding:23px!important}
+ .connect .instagram-inner{border-radius:18px}
+}
+@media(prefers-reduced-motion:reduce){
+ .connect .hero:before,.connect .hero-art:before,.connect .hero-art:after{animation:none!important}
+ .connect a.card,.connect .notice-card,.connect .navbtn,.connect .btn,.connect .hero-art{transition:none!important}
+ .connect a.card:hover,.connect .notice-card:hover,.connect .hero-art:hover{transform:none!important}
+}
