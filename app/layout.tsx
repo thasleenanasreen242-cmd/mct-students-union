@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import "./premium-type.css";
 import "./modern-refresh.css";
+import "./premium-3d.css";
 import MCTChatBot from "./components/MCTChatBot";
 import { ClerkProvider } from "@clerk/nextjs";
 import { clerkReadyForEnvironment } from "../lib/clerk-runtime";
