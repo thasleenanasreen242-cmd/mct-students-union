@@ -307,3 +307,109 @@
     transition:none!important;
   }
 }
+
+
+/* Cinematic legal-world hero inspired by the reference's animated 3D factory scene. */
+.connect .mct-legal-world{
+  --mx:0px;--my:0px;--rx:0deg;--ry:0deg;
+  min-height:clamp(350px,39vw,500px);
+  display:block;isolation:isolate;overflow:hidden;
+  perspective:1100px;transform-style:preserve-3d;
+  background:radial-gradient(ellipse at 50% 42%,#17466b 0%,#0b2747 42%,#07172d 78%,#17182f 100%)!important;
+}
+.connect .mct-legal-world:before{
+  inset:0!important;z-index:0!important;
+  background:radial-gradient(circle at 50% 45%,rgba(100,181,230,.2),transparent 36%),radial-gradient(ellipse at 80% 80%,rgba(224,38,80,.2),transparent 45%)!important;
+  animation:mct-world-breathe 8s ease-in-out infinite alternate!important;
+}
+.connect .mct-legal-world:after{
+  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(115deg,transparent 20%,rgba(255,255,255,.055) 48%,transparent 68%);
+  transform:translateX(-120%);animation:mct-world-scan 10s ease-in-out infinite;
+}
+.connect .legal-world-stars{
+  position:absolute;inset:0;z-index:0;opacity:.8;
+  background-image:radial-gradient(2px 2px at 12% 22%,#fff 50%,transparent 60%),radial-gradient(1px 1px at 79% 17%,#c9eaff 50%,transparent 60%),radial-gradient(2px 2px at 88% 66%,#fff 50%,transparent 60%),radial-gradient(1px 1px at 24% 78%,#f6b7c7 50%,transparent 60%),radial-gradient(1px 1px at 62% 12%,#fff 50%,transparent 60%),radial-gradient(2px 2px at 42% 69%,#a9d9ff 50%,transparent 60%);
+  background-size:100% 100%;animation:mct-world-twinkle 5s ease-in-out infinite alternate;
+}
+.connect .legal-world-halo{
+  position:absolute;width:62%;aspect-ratio:1;left:19%;top:5%;border-radius:50%;
+  border:1px solid rgba(161,211,246,.16);box-shadow:0 0 0 24px rgba(255,255,255,.018),0 0 0 55px rgba(255,255,255,.012),inset 0 0 50px rgba(85,174,230,.08);
+  transform:translate3d(var(--mx),var(--my),-25px);animation:mct-halo-turn 24s linear infinite;
+}
+.connect .legal-world-orbit{
+  position:absolute;left:50%;top:47%;width:78%;height:36%;border:1px solid rgba(190,220,244,.35);
+  border-radius:50%;transform-style:preserve-3d;pointer-events:none;
+  box-shadow:0 0 20px rgba(93,174,224,.09),inset 0 0 18px rgba(93,174,224,.05);
+}
+.connect .legal-world-orbit-a{transform:translate(-50%,-50%) rotateX(68deg) rotateZ(-20deg) translateZ(20px);animation:mct-orbit-spin 18s linear infinite}
+.connect .legal-world-orbit-b{width:63%;height:58%;border-color:rgba(226,71,108,.3);transform:translate(-50%,-50%) rotateX(70deg) rotateY(24deg);animation:mct-orbit-spin 24s linear infinite reverse}
+.connect .legal-world-platform{
+  position:absolute;left:50%;top:73%;width:66%;height:16%;transform:translate(-50%,-50%) rotateX(67deg) translateZ(-8px);transform-style:preserve-3d;
+}
+.connect .legal-world-platform span{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(174,217,246,.5);background:linear-gradient(90deg,rgba(13,54,86,.9),rgba(46,105,145,.48),rgba(87,25,57,.72));box-shadow:0 8px 28px rgba(0,0,0,.3),inset 0 0 24px rgba(113,192,239,.16)}
+.connect .legal-world-platform span:nth-child(2){inset:12px -10px -12px;background:linear-gradient(90deg,#0b2948,#204f70,#4b1e3b);transform:translateZ(-9px)}
+.connect .legal-world-platform span:nth-child(3){inset:23px -18px -22px;border-color:rgba(220,65,103,.42);transform:translateZ(-18px)}
+.connect .legal-world-column{position:absolute;top:31%;width:12%;height:38%;transform-style:preserve-3d;filter:drop-shadow(9px 12px 12px rgba(0,0,0,.35))}
+.connect .legal-world-column i{position:absolute;inset:8% 18% 5%;border:1px solid rgba(219,237,248,.55);border-radius:5px;background:linear-gradient(90deg,#59758e,#d1dce5 28%,#6d879e 48%,#e0e5e9 70%,#385a78);box-shadow:inset 5px 0 9px rgba(255,255,255,.25),inset -5px 0 9px rgba(0,0,0,.2)}
+.connect .legal-world-column b{position:absolute;top:0;left:8%;width:84%;height:11%;border-radius:4px;background:linear-gradient(180deg,#f0d8ae,#8f6a53 48%,#e5c99f);box-shadow:0 5px 8px rgba(0,0,0,.3)}
+.connect .legal-world-column em{position:absolute;bottom:0;left:7%;width:86%;height:8%;border-radius:3px;background:linear-gradient(180deg,#e5c99f,#725344)}
+.connect .column-left{left:20%;transform:translate3d(var(--mx),var(--my),22px) rotateY(12deg);animation:mct-column-float 6s ease-in-out infinite}
+.connect .column-right{right:20%;transform:translate3d(calc(var(--mx) * -1),var(--my),10px) rotateY(-12deg) scale(.9);animation:mct-column-float 7s ease-in-out infinite reverse}
+.connect .legal-world-scales{position:absolute;left:50%;top:39%;width:35%;height:39%;transform:translate3d(calc(-50% + var(--mx)),var(--my),100px) rotateX(var(--rx)) rotateY(var(--ry));transform-style:preserve-3d;filter:drop-shadow(0 15px 15px rgba(0,0,0,.35));animation:mct-scale-hover 6s ease-in-out infinite}
+.connect .scale-finial{position:absolute;top:0;left:calc(50% - 7px);width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff1ca,#d5a75e 45%,#754c34);box-shadow:0 0 18px rgba(245,198,119,.55)}
+.connect .scale-crossbar{position:absolute;left:8%;top:13%;width:84%;height:7px;border-radius:8px;background:linear-gradient(180deg,#fff0c8,#bd8747 55%,#70472d);box-shadow:0 4px 8px rgba(0,0,0,.35)}
+.connect .scale-chain{position:absolute;top:16%;height:32%;width:1px;background:linear-gradient(#e7c58b,#8d6849);transform-origin:top}
+.connect .chain-left{left:17%;transform:rotate(8deg)}.connect .chain-right{right:17%;transform:rotate(-8deg)}
+.connect .scale-pan{position:absolute;top:45%;width:25%;height:8%;border:2px solid #d9ad69;border-top:0;border-radius:0 0 50% 50%;background:linear-gradient(180deg,rgba(241,202,139,.22),rgba(193,133,74,.52));box-shadow:0 8px 12px rgba(0,0,0,.2)}
+.connect .pan-left{left:4%}.connect .pan-right{right:4%}
+.connect .scale-stem{position:absolute;left:calc(50% - 3px);top:13%;height:68%;width:6px;border-radius:8px;background:linear-gradient(90deg,#80552f,#f3d49b 48%,#9a683b)}
+.connect .scale-foot{position:absolute;left:30%;bottom:4%;width:40%;height:9%;border-radius:50%;background:linear-gradient(180deg,#f3d39a,#8c5d37);box-shadow:0 7px 12px rgba(0,0,0,.3)}
+.connect .legal-world-book{position:absolute;left:13%;top:57%;width:23%;height:18%;transform:translate3d(var(--mx),var(--my),75px) rotate(-13deg) rotateY(-22deg);transform-style:preserve-3d;animation:mct-book-float 7s ease-in-out infinite}
+.connect .book-cover{position:absolute;inset:0 8% 0 0;border:1px solid #e6c48c;border-radius:4px 8px 8px 4px;background:linear-gradient(130deg,#a91e42,#50182f 70%,#241a2b);box-shadow:inset 4px 0 7px rgba(255,255,255,.16),7px 9px 15px rgba(0,0,0,.35);display:grid;place-items:center;color:#f6d8a5}
+.connect .book-cover i{font:700 13px Georgia,serif;letter-spacing:.22em}.connect .book-cover b{position:absolute;top:14%;font-size:9px}
+.connect .book-pages{position:absolute;right:0;top:5%;width:12%;height:90%;background:repeating-linear-gradient(180deg,#f7e7c9 0 2px,#b99d79 2px 3px);transform:translateZ(-5px);border-radius:0 3px 3px 0}
+.connect .legal-world-token{position:absolute;display:grid;place-items:center;border:1px solid rgba(244,212,161,.65);border-radius:50%;color:#ffe3ad;background:radial-gradient(circle at 32% 25%,rgba(255,255,255,.38),rgba(196,139,75,.2) 35%,rgba(20,39,60,.88) 72%);box-shadow:0 9px 20px rgba(0,0,0,.3),inset 0 0 12px rgba(255,221,163,.2);transform-style:preserve-3d}
+.connect .legal-world-token span{font:700 22px Georgia,serif;text-shadow:0 0 12px rgba(255,215,145,.5)}
+.connect .token-one{width:54px;height:54px;right:17%;top:25%;transform:translateZ(115px);animation:mct-token-drift 5s ease-in-out infinite}
+.connect .token-two{width:43px;height:43px;right:12%;top:61%;transform:translateZ(70px);animation:mct-token-drift 6s ease-in-out infinite reverse}
+.connect .token-three{width:34px;height:34px;left:37%;top:20%;transform:translateZ(135px);animation:mct-token-drift 7s ease-in-out infinite}
+.connect .legal-world-label{position:absolute;z-index:4;color:#c9dff0;font-size:9px;font-weight:800;letter-spacing:.2em}
+.connect .label-top{left:8%;top:9%}.connect .label-top i{display:inline-block;width:6px;height:6px;margin-right:8px;border-radius:50%;background:#f04b70;box-shadow:0 0 12px #f04b70}
+.connect .label-bottom{right:7%;bottom:8%;font-size:8px;color:#a9c1d5}.connect .label-bottom span{color:#f26b87}
+.connect .legal-world-caption{position:absolute;z-index:4;left:7%;bottom:8%;display:flex;flex-direction:column;gap:6px;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.4);transform:translateZ(42px)}
+.connect .legal-world-caption strong{font-size:clamp(20px,2.4vw,30px);line-height:.92;letter-spacing:-.055em}
+.connect .legal-world-caption span{font-size:7px;letter-spacing:.13em;color:#c1d5e6}
+@keyframes mct-world-breathe{from{opacity:.5;transform:scale(.98)}to{opacity:1;transform:scale(1.04)}}
+@keyframes mct-world-scan{0%,25%{transform:translateX(-120%)}65%,100%{transform:translateX(120%)}}
+@keyframes mct-world-twinkle{from{opacity:.4}to{opacity:1}}
+@keyframes mct-halo-turn{to{transform:translate3d(var(--mx),var(--my),-25px) rotate(360deg)}}
+@keyframes mct-orbit-spin{to{rotate:360deg}}
+@keyframes mct-column-float{0%,100%{translate:0 0}50%{translate:0 -9px}}
+@keyframes mct-scale-hover{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -10px;rotate:1deg}}
+@keyframes mct-book-float{0%,100%{translate:0 0;rotate:-1deg}50%{translate:0 -12px;rotate:2deg}}
+@keyframes mct-token-drift{0%,100%{translate:0 0}50%{translate:0 -13px}}
+@media(max-width:800px){
+ .connect .mct-legal-world{min-height:370px}
+ .connect .legal-world-column{top:33%;height:34%}
+ .connect .legal-world-scales{width:40%;top:40%}
+ .connect .legal-world-token{scale:.82}
+ .connect .legal-world-caption strong{font-size:24px}
+}
+@media(max-width:600px){
+ .connect .mct-legal-world{min-height:330px}
+ .connect .legal-world-column{width:13%;top:34%;height:31%}
+ .connect .column-left{left:15%}.connect .column-right{right:15%}
+ .connect .legal-world-scales{width:46%;top:42%}
+ .connect .legal-world-book{left:8%;top:59%;width:25%;height:16%}
+ .connect .token-one{right:9%;top:26%}
+ .connect .token-two{right:7%;top:62%}
+ .connect .legal-world-caption{left:6%;bottom:7%}
+ .connect .legal-world-label{font-size:7px}
+ .connect .label-bottom{right:5%;bottom:8%}
+}
+@media(prefers-reduced-motion:reduce){
+ .connect .mct-legal-world:before,.connect .mct-legal-world:after,.connect .legal-world-stars,
+ .connect .legal-world-halo,.connect .legal-world-orbit,.connect .legal-world-column,
+ .connect .legal-world-scales,.connect .legal-world-book,.connect .legal-world-token{animation:none!important}
+}
