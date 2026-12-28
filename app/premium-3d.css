@@ -413,3 +413,89 @@
  .connect .legal-world-halo,.connect .legal-world-orbit,.connect .legal-world-column,
  .connect .legal-world-scales,.connect .legal-world-book,.connect .legal-world-token{animation:none!important}
 }
+
+
+/* Full-page cinematic atmosphere, glass depth and section-to-section motion. */
+.connect{position:relative;isolation:isolate;overflow:clip}
+.connect:before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(ellipse at 8% 18%,rgba(28,94,145,.075),transparent 32%),
+    radial-gradient(ellipse at 92% 46%,rgba(207,35,76,.065),transparent 30%),
+    radial-gradient(ellipse at 50% 92%,rgba(25,77,119,.06),transparent 34%);
+  background-size:140% 140%;
+  animation:mct-page-atmosphere 24s ease-in-out infinite alternate;
+}
+@keyframes mct-page-atmosphere{
+  0%{background-position:0% 20%,100% 35%,50% 100%}
+  100%{background-position:45% 60%,55% 70%,20% 40%}
+}
+.connect .section{isolation:isolate;transform-style:preserve-3d}
+.connect .section:after{
+  content:"";position:absolute;z-index:-1;pointer-events:none;
+  width:min(52vw,680px);height:min(52vw,680px);border-radius:50%;
+  right:-28%;top:4%;opacity:.42;
+  background:radial-gradient(circle,rgba(43,105,151,.075),transparent 68%);
+  transform:translate3d(0,0,-50px);
+}
+.connect .section.alt:after{right:auto;left:-30%;background:radial-gradient(circle,rgba(208,42,82,.055),transparent 68%)}
+.connect .sectionhead{transform-origin:center bottom}
+.connect .union-layout,.connect .cards,.connect .feature,.connect .chairman-card{
+  perspective:1200px;transform-style:preserve-3d;
+}
+.connect .union-layout article,.connect .chairman-card,.connect .featurebox,
+.connect .notice-card,.connect #quick-access a.card,.connect .instagram-inner{
+  -webkit-backdrop-filter:blur(10px);
+  backdrop-filter:blur(10px);
+}
+.connect .union-introduction,.connect .chairman-card,.connect .notice-card{
+  background-image:linear-gradient(145deg,rgba(255,255,255,.96),rgba(242,247,252,.88))!important;
+}
+.connect .union-objectives,.connect .featurebox{
+  background-image:linear-gradient(145deg,rgba(7,28,53,.97),rgba(18,63,96,.94) 62%,rgba(109,33,64,.96))!important;
+}
+.connect .cards>.card,.connect .notice-grid>.notice-card{
+  transform-style:preserve-3d;will-change:transform;
+}
+.connect .cards>.card:before,.connect .notice-grid>.notice-card:before{
+  transform:translateZ(3px);
+  box-shadow:0 0 22px rgba(226,42,81,.13);
+}
+.connect .cards>.card .card-symbol,.connect .featurebox .service-art,
+.connect .chairman-avatar,.connect .section-symbol{
+  transform:translateZ(24px);
+  transition:transform .4s cubic-bezier(.2,.75,.2,1),filter .4s ease;
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .connect .cards>.card:hover .card-symbol,
+  .connect .featurebox:hover .service-art,
+  .connect .chairman-card:hover .chairman-avatar{
+    transform:translateZ(42px) rotateY(-7deg) rotateX(5deg);
+    filter:drop-shadow(0 12px 15px rgba(0,0,0,.18));
+  }
+  .connect .union-layout article:hover{transform:translateY(-5px) rotateY(-1deg)!important}
+}
+.connect .hero,.connect .section,.connect .instagram-strip{
+  scroll-margin-top:90px;
+}
+.connect .sectionhead h2,.connect .college-brief h2,.connect .chairman-copy h2,
+.connect .feature h2{ text-wrap:balance }
+.connect .footer{position:relative;isolation:isolate;overflow:hidden}
+.connect .footer:after{
+  content:"";position:absolute;pointer-events:none;z-index:0;
+  width:440px;height:440px;right:-180px;top:-260px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.1);
+  box-shadow:0 0 0 35px rgba(255,255,255,.018),0 0 0 75px rgba(255,255,255,.012);
+}
+.connect .footer>.wrap{position:relative;z-index:1}
+@media(max-width:800px){
+  .connect:before{position:absolute;opacity:.7}
+  .connect .section:after{width:85vw;height:85vw;right:-55%;opacity:.3}
+  .connect .section.alt:after{left:-55%}
+  .connect .union-layout,.connect .cards,.connect .feature,.connect .chairman-card{perspective:850px}
+}
+@media(prefers-reduced-motion:reduce){
+  .connect:before{animation:none!important}
+  .connect .cards>.card .card-symbol,.connect .featurebox .service-art,
+  .connect .chairman-avatar,.connect .section-symbol{transition:none!important;transform:none!important}
+}
