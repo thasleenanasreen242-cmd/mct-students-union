@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 import "./premium-type.css";
 import "./modern-refresh.css";
+import "./cinematic-experience.css";
+import CinematicEnhancements from "./components/CinematicEnhancements";
 import MCTChatBot from "./components/MCTChatBot";
 import { ClerkProvider } from "@clerk/nextjs";
 import { clerkReadyForEnvironment } from "../lib/clerk-runtime";
@@ -22,7 +24,7 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const content = <><a className="skip-link" href="#main-content">Skip to main content</a>{children}<MCTChatBot /></>;
+  const content = <><a className="skip-link" href="#main-content">Skip to main content</a><CinematicEnhancements />{children}<MCTChatBot /></>;
   return (
     <html lang="en">
       <body>{clerkReadyForEnvironment() ? <ClerkProvider>{content}</ClerkProvider> : content}</body>
