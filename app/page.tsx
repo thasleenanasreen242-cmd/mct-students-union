@@ -33,7 +33,8 @@ const quick = [
 {title:"Digital library",detail:"Law study resources and papers",href:"/library",icon:"02",symbol:"book"},
 {title:"Union transparency",detail:"Follow verified outcomes",href:"/transparency",icon:"03",symbol:"landmark"},
 {title:"Share an idea",detail:"Suggest a campus improvement on WhatsApp",href:suggestionWhatsApp,icon:"04",symbol:"quill"},
-{title:"Announcements",detail:"Important campus updates",href:"#announcements",icon:"05",symbol:"scroll"}
+{title:"Announcements",detail:"Important campus updates",href:"#announcements",icon:"05",symbol:"scroll"},
+{title:"Virtual courtroom",detail:"Explore an immersive 3D law-court experience",href:"/courtroom",icon:"06",symbol:"gavel"}
 ];
 function Heading({eyebrow,title,description,icon}:{eyebrow:string,title:string,description:string,icon:CourtIconName}){return <div className="sectionhead"><div><div className="section-label-row"><span className="section-symbol"><CourtIcon name={icon}/></span><div className="eyebrow">{eyebrow}</div></div><h2>{title}</h2></div><p>{description}</p></div>}
 export const dynamic = "force-dynamic";
