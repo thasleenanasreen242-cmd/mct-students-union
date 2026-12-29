@@ -1,97 +1,90 @@
 .credit {
   grid-column: 1 / -1;
   position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
-  grid-template-rows: auto auto;
+  display: flex;
   align-items: center;
-  gap: 9px 12px;
-  width: min(100%, 510px);
-  margin-top: -18px;
-  padding: 17px 18px 17px 21px;
-  overflow: hidden;
-  border: 1px solid rgba(205, 220, 235, .17);
-  border-radius: 13px;
-  background:
-    linear-gradient(105deg, rgba(185, 23, 63, .16), transparent 38%),
-    linear-gradient(120deg, #102d49 0%, #0a2037 72%, #101d32 100%);
-  color: #dce6ef;
-  font-size: 12px;
-  line-height: 1.45;
-  box-shadow: 0 14px 34px rgba(0, 0, 0, .17), inset 0 1px 0 rgba(255, 255, 255, .06);
-  transition: border-color .25s ease, box-shadow .25s ease, transform .25s ease;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+  width: fit-content;
+  max-width: 100%;
+  margin-top: -10px;
+  padding: 16px 0 0;
+  border: 0;
+  border-top: 1px solid rgba(210, 224, 238, .16);
+  border-radius: 0;
+  background: transparent;
+  color: #bdcbd9;
+  font-size: 11px;
+  line-height: 1.5;
+  box-shadow: none;
 }
 
 .credit:before {
-  content: "";
-  position: absolute;
-  inset: 0 auto 0 0;
-  width: 3px;
-  background: linear-gradient(180deg, #e2c18e, #c51d46 70%);
-}
-
-.credit:after {
-  content: "BRAND PARTNER";
-  position: absolute;
-  top: 15px;
-  right: 17px;
-  color: #d7bb8c;
-  font-size: 8px;
-  font-weight: 850;
+  content: "DESIGNED & DEVELOPED BY";
+  position: static;
+  display: block;
+  width: auto;
+  height: auto;
+  flex: 0 0 100%;
+  background: none;
+  color: #9fb1c3;
+  font-size: 9px;
+  font-weight: 800;
   letter-spacing: .17em;
 }
 
+.credit:after {
+  content: none;
+}
+
 .credit > span {
-  grid-column: 1 / -1;
-  color: #aebfd0;
-  font-size: 10px;
-  font-weight: 750;
-  letter-spacing: .12em;
-  text-transform: uppercase;
+  display: none;
 }
 
 .credit a.website,
 .credit a.instagram {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
-  min-width: 0;
-  min-height: 43px;
-  padding: 9px 12px;
-  border-radius: 8px;
+  gap: 14px;
+  min-height: 42px;
+  padding: 9px 14px;
+  border-radius: 7px;
   text-decoration: none;
-  transition: color .2s ease, background .2s ease, border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+  transition: color .2s ease, background .2s ease, border-color .2s ease, transform .2s ease;
 }
 
 .credit a.website {
-  border: 1px solid rgba(220, 44, 83, .55);
-  background: linear-gradient(100deg, #c51c46, #a91439);
+  min-width: 164px;
+  border: 1px solid rgba(220, 45, 84, .7);
+  background: #bd1b42;
   color: #fff;
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 850;
   letter-spacing: -.025em;
-  box-shadow: 0 5px 16px rgba(174, 19, 57, .2), inset 0 1px 0 rgba(255, 255, 255, .16);
+  box-shadow: 0 5px 15px rgba(174, 19, 57, .18);
 }
 
 .credit a.website:hover {
   transform: translateY(-2px);
-  background: linear-gradient(100deg, #e02b57, #bd1943);
-  box-shadow: 0 9px 21px rgba(174, 19, 57, .32);
+  border-color: #ef6684;
+  background: #d32350;
+  box-shadow: 0 8px 20px rgba(174, 19, 57, .28);
 }
 
 .credit a.instagram {
-  border: 1px solid rgba(205, 220, 235, .22);
-  background: rgba(255, 255, 255, .035);
-  color: #dce6ef;
+  min-width: 150px;
+  border: 1px solid rgba(194, 211, 228, .22);
+  background: transparent;
+  color: #c8d5e1;
   font-size: 11px;
-  font-weight: 750;
+  font-weight: 700;
 }
 
 .credit a.instagram:hover {
   transform: translateY(-2px);
   border-color: rgba(220, 190, 139, .55);
-  background: rgba(220, 190, 139, .08);
+  background: rgba(220, 190, 139, .07);
   color: #fff;
 }
 
@@ -102,18 +95,25 @@
 
 @media (max-width: 600px) {
   .credit {
-    grid-template-columns: 1fr;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     width: 100%;
-    max-width: 390px;
-    margin-top: -8px;
-    padding: 16px;
-    gap: 8px;
+    gap: 10px;
+    margin-top: 0;
+    padding-top: 14px;
   }
-  .credit:after { top: 15px; right: 14px; font-size: 7px; }
-  .credit > span { padding-right: 95px; font-size: 9px; }
-  .credit a.website, .credit a.instagram { min-height: 42px; }
+  .credit:before {
+    grid-column: 1 / -1;
+    font-size: 8px;
+  }
+  .credit a.website, .credit a.instagram {
+    min-width: 0;
+    min-height: 42px;
+    padding: 9px 10px;
+    font-size: 10px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .credit, .credit a.website, .credit a.instagram { transition: none; }
+  .credit a.website, .credit a.instagram { transition: none; }
 }
