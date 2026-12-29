@@ -528,3 +528,13 @@ html { scroll-behavior: auto !important; }
 @media(max-width:900px){.connect .footer>.wrap.footer-layout{grid-template-columns:1.3fr 1fr 1fr;gap:36px 28px}.connect .footer-brand{grid-column:1/-1;max-width:540px}.connect .footer-brand p{max-width:480px}.connect .footerbottom{margin-top:4px!important}}
 @media(max-width:600px){.connect .footer{padding:54px 0 23px!important}.connect .footer>.wrap.footer-layout{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 18px}.connect .footer-brand{grid-column:1/-1}.connect .footer-brandmark{gap:11px}.connect .footer-brand-monogram{width:50px;height:50px;border-radius:14px;font-size:18px}.connect .footer-brand-name{font-size:13px}.connect .footer-brand p{margin:17px 0 14px;font-size:12px}.connect .footer-group{gap:11px}.connect .footer-group h2{font-size:9px;margin:0 0 5px}.connect .footer-group a{font-size:11px;overflow-wrap:anywhere}.connect .footerbottom{grid-column:1/-1;flex-direction:column;gap:5px;margin-top:0!important;padding-top:17px!important;font-size:9px!important}.connect .footer .credit{grid-column:1/-1;margin-top:-14px}}
 @media(prefers-reduced-motion:reduce){.connect .footer-social,.connect .footer-group a,.connect .footer-group a:before{transition:none!important}}
+
+
+/* Footer identity now mirrors the homepage hero/header crest and palette */
+.connect .footer-brandmark{gap:15px!important}
+.connect .footer-brand-logo{display:block;width:58px;height:66px;flex:0 0 58px;object-fit:contain;object-position:center;filter:drop-shadow(0 5px 12px rgba(0,0,0,.2))}
+.connect .footer-brand-name{color:#fff!important;letter-spacing:.045em!important}
+.connect .footer-brand-name small{color:#d6b27c!important;letter-spacing:.16em!important}
+.connect .footer-brand p{color:#c4d2df!important}
+.connect .footer{background:radial-gradient(ellipse at 78% 0%,rgba(174,32,62,.14),transparent 35%),linear-gradient(112deg,#061426 0%,#0a2038 58%,#101d32 100%)!important}
+@media(max-width:600px){.connect .footer-brandmark{gap:11px!important}.connect .footer-brand-logo{width:49px;height:56px;flex-basis:49px}}
