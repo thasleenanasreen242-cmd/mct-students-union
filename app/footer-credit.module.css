@@ -1,54 +1,53 @@
 .credit {
   grid-column: 1 / -1;
   position: relative;
-  isolation: isolate;
   display: grid;
-  gap: 10px;
-  width: min(100%, 340px);
-  margin-top: -22px;
-  padding: 20px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+  grid-template-rows: auto auto;
+  align-items: center;
+  gap: 9px 12px;
+  width: min(100%, 510px);
+  margin-top: -18px;
+  padding: 17px 18px 17px 21px;
   overflow: hidden;
-  border: 1px solid rgba(218, 183, 128, .38);
-  border-radius: 18px;
+  border: 1px solid rgba(205, 220, 235, .17);
+  border-radius: 13px;
   background:
-    radial-gradient(ellipse at 100% 0%, rgba(190, 27, 66, .2), transparent 58%),
-    linear-gradient(145deg, rgba(21, 51, 77, .96), rgba(8, 29, 49, .96));
-  color: #d3dfeb;
-  font-size: 13px;
-  line-height: 1.5;
-  box-shadow: 0 18px 42px rgba(0, 0, 0, .2), inset 0 1px 0 rgba(255, 255, 255, .08);
-  transition: transform .28s ease, border-color .28s ease, box-shadow .28s ease;
+    linear-gradient(105deg, rgba(185, 23, 63, .16), transparent 38%),
+    linear-gradient(120deg, #102d49 0%, #0a2037 72%, #101d32 100%);
+  color: #dce6ef;
+  font-size: 12px;
+  line-height: 1.45;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, .17), inset 0 1px 0 rgba(255, 255, 255, .06);
+  transition: border-color .25s ease, box-shadow .25s ease, transform .25s ease;
 }
 
 .credit:before {
   content: "";
   position: absolute;
-  z-index: -1;
   inset: 0 auto 0 0;
   width: 3px;
-  background: linear-gradient(180deg, #e3c28e, #c51d46 72%, transparent);
+  background: linear-gradient(180deg, #e2c18e, #c51d46 70%);
 }
 
 .credit:after {
-  content: "CREATIVE PARTNER";
-  justify-self: start;
-  grid-row: 1;
-  padding: 4px 8px;
-  border: 1px solid rgba(220, 184, 127, .28);
-  border-radius: 999px;
-  background: rgba(220, 184, 127, .08);
-  color: #e5c895;
-  font-size: 9px;
-  font-weight: 800;
-  letter-spacing: .16em;
+  content: "BRAND PARTNER";
+  position: absolute;
+  top: 15px;
+  right: 17px;
+  color: #d7bb8c;
+  font-size: 8px;
+  font-weight: 850;
+  letter-spacing: .17em;
 }
 
 .credit > span {
-  grid-row: 2;
-  color: #c4d2df;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: .025em;
+  grid-column: 1 / -1;
+  color: #aebfd0;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: .12em;
+  text-transform: uppercase;
 }
 
 .credit a.website,
@@ -56,41 +55,44 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 10px;
-  min-height: 48px;
-  padding: 11px 14px;
-  border: 1px solid transparent;
-  border-radius: 11px;
-  font-weight: 800;
+  gap: 8px;
+  min-width: 0;
+  min-height: 43px;
+  padding: 9px 12px;
+  border-radius: 8px;
   text-decoration: none;
-  transition: transform .22s ease, background .22s ease, border-color .22s ease, box-shadow .22s ease;
+  transition: color .2s ease, background .2s ease, border-color .2s ease, transform .2s ease, box-shadow .2s ease;
 }
 
 .credit a.website {
-  background: linear-gradient(110deg, #d51f4b, #a91439);
+  border: 1px solid rgba(220, 44, 83, .55);
+  background: linear-gradient(100deg, #c51c46, #a91439);
   color: #fff;
-  font-size: 16px;
-  box-shadow: 0 8px 20px rgba(180, 20, 60, .25), inset 0 1px 0 rgba(255, 255, 255, .2);
+  font-size: 15px;
+  font-weight: 850;
+  letter-spacing: -.025em;
+  box-shadow: 0 5px 16px rgba(174, 19, 57, .2), inset 0 1px 0 rgba(255, 255, 255, .16);
 }
 
 .credit a.website:hover {
   transform: translateY(-2px);
-  background: linear-gradient(110deg, #e12a57, #bd1943);
-  box-shadow: 0 12px 26px rgba(190, 27, 66, .36), inset 0 1px 0 rgba(255, 255, 255, .24);
+  background: linear-gradient(100deg, #e02b57, #bd1943);
+  box-shadow: 0 9px 21px rgba(174, 19, 57, .32);
 }
 
 .credit a.instagram {
-  border-color: rgba(196, 213, 229, .25);
+  border: 1px solid rgba(205, 220, 235, .22);
   background: rgba(255, 255, 255, .035);
-  color: #edf4fb;
-  font-size: 13px;
+  color: #dce6ef;
+  font-size: 11px;
+  font-weight: 750;
 }
 
 .credit a.instagram:hover {
   transform: translateY(-2px);
-  border-color: rgba(220, 184, 127, .52);
-  background: rgba(220, 184, 127, .09);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, .12);
+  border-color: rgba(220, 190, 139, .55);
+  background: rgba(220, 190, 139, .08);
+  color: #fff;
 }
 
 .credit a:focus-visible {
@@ -100,13 +102,16 @@
 
 @media (max-width: 600px) {
   .credit {
+    grid-template-columns: 1fr;
     width: 100%;
-    max-width: 360px;
-    margin-top: -10px;
-    padding: 17px;
-    border-radius: 15px;
+    max-width: 390px;
+    margin-top: -8px;
+    padding: 16px;
+    gap: 8px;
   }
-  .credit a.website { font-size: 15px; }
+  .credit:after { top: 15px; right: 14px; font-size: 7px; }
+  .credit > span { padding-right: 95px; font-size: 9px; }
+  .credit a.website, .credit a.instagram { min-height: 42px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
