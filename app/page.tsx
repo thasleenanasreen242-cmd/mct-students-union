@@ -73,7 +73,7 @@ export default function Home(){
     <div className="wrap footer-layout">
       <div className="footer-brand">
         <Link className="footer-brandmark" href="#top" aria-label="MCT Students’ Union home">
-          <span className="footer-brand-monogram">MCT</span>
+          <img className="footer-brand-logo" src="https://mctlawcollege.org/assets/images/branding/logo-new.webp" alt="MCT College of Legal Studies crest" width="58" height="66"/>
           <span className="footer-brand-name">STUDENTS’ UNION<small>COLLEGE OF LEGAL STUDIES</small></span>
         </Link>
         <p>A permanent student-led digital campus platform for MCT College of Legal Studies — connecting student voices, resources and campus life.</p>
