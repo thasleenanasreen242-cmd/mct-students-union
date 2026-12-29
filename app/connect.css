@@ -515,3 +515,26 @@
     linear-gradient(90deg,rgba(5,24,47,.88) 0%,rgba(7,31,58,.78) 58%,rgba(8,27,48,.58) 100%),
     url("/images/mct-card-bg-scales.jpg") right center / cover no-repeat;
 }
+
+
+/* Objectives panel: dedicated books artwork; scales artwork remains on other cards */
+.connect .union-objectives{
+  background:
+    linear-gradient(108deg,rgba(10,29,51,.94) 0%,rgba(14,31,53,.9) 48%,rgba(76,27,49,.86) 100%),
+    url("/images/mct-card-bg-books.jpg") right center / cover no-repeat !important;
+  background-blend-mode:normal;
+  border:1px solid rgba(201,166,110,.2);
+  box-shadow:0 22px 48px rgba(5,18,36,.2),inset 0 1px 0 rgba(255,255,255,.08);
+}
+.connect .union-objectives li{
+  border-bottom-color:rgba(221,231,240,.17);
+}
+.connect .union-objectives li:last-child{border-bottom:0}
+.connect .union-objectives li::before{color:#b7cce0}
+.connect .union-objectives li span{color:#e0e8f0}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .connect .union-objectives:hover{
+    background-position:center,96% center !important;
+    box-shadow:0 26px 56px rgba(5,18,36,.25),0 0 24px rgba(191,39,68,.1),inset 0 1px 0 rgba(255,255,255,.08);
+  }
+}
