@@ -15,3 +15,23 @@
 .library-return { margin-top:32px; }
 @media(max-width:920px) { .library-folder-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media(max-width:650px) { .library-folder-grid { grid-template-columns:1fr; } .connect .library-folder { min-height:260px;padding:25px; } }
+
+
+/* Legal Knowledge Centre — clear subject-led navigation and resource hierarchy */
+.knowledge-nav{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 38px;padding:12px;border:1px solid rgba(15,43,68,.1);border-radius:14px;background:#f5f7fa}
+.connect .knowledge-nav a{padding:9px 13px;border:1px solid #dce3eb;border-radius:8px;background:#fff;color:#18344e;font-size:12px;font-weight:750;text-decoration:none;transition:background .2s,border-color .2s,color .2s,transform .2s}
+.connect .knowledge-nav a:hover{background:#a91d40;border-color:#a91d40;color:#fff;transform:translateY(-2px)}
+.knowledge-intro{margin:0 0 25px;max-width:760px}
+.knowledge-intro h2{margin:9px 0;color:#102b45;font-size:clamp(25px,3vw,36px);letter-spacing:-.035em}
+.knowledge-intro p{color:#5b6d80;line-height:1.7}
+.knowledge-extra-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:30px 0}
+.knowledge-extra{position:relative;overflow:hidden;min-height:230px;padding:24px;border:1px solid rgba(18,48,75,.13);border-top:2px solid #a91d40;border-radius:15px;background:linear-gradient(145deg,#fff,#f3f6f9);box-shadow:0 13px 30px rgba(8,30,52,.055);transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
+.knowledge-extra:after{content:"";position:absolute;right:-35px;bottom:-65px;width:150px;height:150px;border:1px solid rgba(169,29,64,.09);border-radius:50%;box-shadow:0 0 0 22px rgba(169,29,64,.025),0 0 0 44px rgba(169,29,64,.018);pointer-events:none}
+.knowledge-extra .num{color:#a91d40;font-size:10px;letter-spacing:.12em;font-weight:800}
+.knowledge-extra h3{margin:22px 0 9px;color:#102b45;font-size:19px}
+.knowledge-extra p{color:#607286;font-size:13px;line-height:1.7}
+.knowledge-status{display:inline-block;margin-top:12px;padding:6px 9px;border:1px solid rgba(169,29,64,.16);border-radius:6px;background:#fff5f7;color:#9c2543;font-size:10px;font-weight:800;letter-spacing:.04em}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.knowledge-extra:hover{transform:translateY(-4px);border-color:rgba(169,29,64,.32);box-shadow:0 20px 38px rgba(8,30,52,.1)}}
+@media(max-width:800px){.knowledge-extra-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.knowledge-extra-grid{grid-template-columns:1fr}.knowledge-extra{min-height:190px;padding:20px}.knowledge-nav{gap:7px}.connect .knowledge-nav a{font-size:11px;padding:8px 10px}}
+@media(prefers-reduced-motion:reduce){.knowledge-extra,.knowledge-nav a{transition:none!important}}
