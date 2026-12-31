@@ -77,3 +77,14 @@
   .hero { grid-template-columns: 1fr; }
   .heroIcon { display: none; }
 }
+
+/* Shared MCT identity treatment */
+.page { background: #f6f7f8; color: #13263b; font-family: "Manrope", "DM Sans", sans-serif; }
+.header { position: sticky; top: 0; z-index: 60; background: rgba(5,23,44,.97); border-bottom: 1px solid rgba(216,184,121,.3); box-shadow: 0 8px 26px rgba(4,19,38,.12); backdrop-filter: blur(16px); }
+.brand { color: #fff; font-family: "Manrope", sans-serif; letter-spacing: .015em; }
+.brand strong { color: #f05a70; }
+.back { border-color: rgba(216,184,121,.42); background: transparent; color: #f3f5f8; border-radius: 5px; }
+.back:hover { background: rgba(197,29,61,.2); border-color: #d8b879; }
+.hero { border-radius: 0; background: linear-gradient(120deg,#041326 0%,#0b2a49 68%,#701b36 120%); border-bottom: 3px solid #c51d3d; }
+.eyebrow { color: #f1bdc7; }
+.heroIcon { border-color: rgba(216,184,121,.45); color: #d8b879; }
