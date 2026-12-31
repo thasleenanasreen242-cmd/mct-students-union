@@ -7,6 +7,7 @@ import Link from "next/link";
 import ActionArrow from "../components/ActionArrow";
 import type { Metadata } from "next";
 import { PublishedUnionContent } from "../components/PublishedUnionContent";
+import ResourceExplorer from "./ResourceExplorer";
 import "../published.css";
 
 export const dynamic = "force-dynamic";
@@ -62,6 +63,7 @@ export default function LibraryPage() {
             <a href="#bare-acts">Bare Acts</a><a href="#legal-articles">Legal articles</a><a href="#case-summaries">Case summaries</a><a href="#moot-court">Moot court</a><a href="#question-papers">Question papers</a>
           </nav>
           <div className="knowledge-intro"><span className="eyebrow">YOUR LEGAL LEARNING SPACE</span><h2>Research. Understand. Argue.</h2><p>A structured starting point for legislation, legal research, case reading and advocacy practice.</p></div>
+          <ResourceExplorer />
           <div className="library-folder-grid" id="question-papers">
             <article className="library-folder">
               <span className="num">01 / ACADEMICS</span>
