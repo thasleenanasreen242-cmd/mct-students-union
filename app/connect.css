@@ -578,3 +578,64 @@
     box-shadow:0 27px 56px rgba(5,18,36,.27),0 0 25px rgba(191,39,68,.12),inset 0 1px 0 rgba(255,255,255,.09);
   }
 }
+
+
+/* Distinctive image cards — books, gavel and graduation cap */
+.connect .union-objectives,
+.connect #grievance .featurebox,
+.connect #suggestions .featurebox{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  border-radius:18px;
+  transform-style:preserve-3d;
+  backface-visibility:hidden;
+  transition:transform .38s cubic-bezier(.2,.75,.25,1),box-shadow .38s ease,border-color .3s ease,background-position .55s ease;
+}
+.connect .union-objectives:after,
+.connect #grievance .featurebox:after,
+.connect #suggestions .featurebox:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  border-radius:inherit;
+  background:linear-gradient(125deg,rgba(255,255,255,.09),transparent 28% 72%,rgba(4,13,27,.12));
+  opacity:.7;
+}
+.connect .union-objectives>*,
+.connect #grievance .featurebox>*,
+.connect #suggestions .featurebox>*{
+  position:relative;
+  z-index:1;
+}
+.connect .union-objectives{
+  transform:perspective(1200px) rotateY(-1deg);
+}
+.connect #grievance .featurebox,
+.connect #suggestions .featurebox{
+  transform:perspective(1200px) rotateY(1deg);
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .connect .union-objectives:hover{
+    transform:perspective(1200px) rotateY(0deg) translateY(-5px);
+    border-color:rgba(221,190,137,.48);
+    box-shadow:0 28px 58px rgba(5,18,36,.27),0 0 26px rgba(191,39,68,.12),inset 0 1px 0 rgba(255,255,255,.1);
+  }
+  .connect #grievance .featurebox:hover,
+  .connect #suggestions .featurebox:hover{
+    transform:perspective(1200px) rotateY(0deg) translateY(-6px);
+    border-color:rgba(221,190,137,.5);
+  }
+}
+@media(max-width:800px){
+  .connect .union-objectives,
+  .connect #grievance .featurebox,
+  .connect #suggestions .featurebox{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .connect .union-objectives,
+  .connect #grievance .featurebox,
+  .connect #suggestions .featurebox{transform:none!important;transition:none!important}
+}
