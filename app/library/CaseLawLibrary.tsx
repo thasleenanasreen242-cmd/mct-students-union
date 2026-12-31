@@ -50,6 +50,7 @@ export default function CaseLawLibrary() {
   const [query, setQuery] = useState("");
   const [subject, setSubject] = useState("All subjects");
   const [expanded, setExpanded] = useState<string | null>(null);
+  const [readingDark, setReadingDark] = useState(false);
   const subjects = useMemo(() => ["All subjects", ...Array.from(new Set(cases.map((item) => item.subject)))], []);
   const filtered = cases.filter((item) => {
     const q = query.trim().toLowerCase();
@@ -57,8 +58,8 @@ export default function CaseLawLibrary() {
     return matches && (subject === "All subjects" || item.subject === subject);
   });
   return (
-    <section className="case-law-library" aria-labelledby="case-law-library-title">
-      <div className="case-law-heading"><div><span className="eyebrow">READ · UNDERSTAND · APPLY</span><h2 id="case-law-library-title">Case-law reading room</h2><p>Explore structured briefs covering the facts, legal issues, decisions and principles of landmark cases.</p></div><span className="case-law-count" aria-live="polite">{filtered.length} {filtered.length === 1 ? "case" : "cases"}</span></div>
+    <section className={readingDark ? "case-law-library reading-dark" : "case-law-library"} aria-labelledby="case-law-library-title">
+      <div className="case-law-heading"><div><span className="eyebrow">READ · UNDERSTAND · APPLY</span><h2 id="case-law-library-title">Case-law reading room</h2><p>Explore structured briefs covering the facts, legal issues, decisions and principles of landmark cases.</p></div><div className="case-law-heading-actions"><button type="button" className="reading-mode-toggle" aria-pressed={readingDark} onClick={() => setReadingDark(!readingDark)}>{readingDark ? "☀ Light reading" : "◐ Dark reading"}</button><span className="case-law-count" aria-live="polite">{filtered.length} {filtered.length === 1 ? "case" : "cases"}</span></div></div>
       <div className="case-law-controls">
         <label><span>Search cases</span><input type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search case name, citation or legal principle…" /></label>
         <label><span>Related subject</span><select value={subject} onChange={(event) => setSubject(event.target.value)}>{subjects.map((item) => <option key={item}>{item}</option>)}</select></label>
