@@ -8,6 +8,7 @@ import ActionArrow from "../components/ActionArrow";
 import type { Metadata } from "next";
 import { PublishedUnionContent } from "../components/PublishedUnionContent";
 import ResourceExplorer from "./ResourceExplorer";
+import CaseLawLibrary from "./CaseLawLibrary";
 import "../published.css";
 
 export const dynamic = "force-dynamic";
@@ -86,9 +87,10 @@ export default function LibraryPage() {
           </div>
           <div className="knowledge-extra-grid">
             <article className="knowledge-extra" id="legal-articles"><span className="num">03 / LEGAL RESEARCH</span><h3>Legal articles &amp; explainers</h3><p>Build your understanding with student-friendly legal explainers, research notes and subject-wise reading material.</p><span className="knowledge-status">Curated articles coming soon</span></article>
-            <article className="knowledge-extra" id="case-summaries"><span className="num">04 / CASE LAW</span><h3>Case summaries</h3><p>Organised case briefs with facts, issues, decisions and legal principles to support classroom learning and exam revision.</p><span className="knowledge-status">Case collection coming soon</span></article>
+            <article className="knowledge-extra" id="case-summaries"><span className="num">04 / CASE LAW</span><h3>Case summaries</h3><p>Organised case briefs with facts, issues, decisions and legal principles to support classroom learning and exam revision.</p><span className="knowledge-status">Explore the case-law reading room below</span></article>
             <article className="knowledge-extra" id="moot-court"><span className="num">05 / ADVOCACY</span><h3>Moot court resources</h3><p>Find guidance for memorial writing, research, oral submissions, authorities and moot court preparation.</p><span className="knowledge-status">Moot resources coming soon</span></article>
           </div>
+          <CaseLawLibrary />
           <div style={{marginTop:32}}><h2>Union-managed PDF collection</h2><p>Study documents uploaded by authorised Union administration.</p><PublishedUnionContent kind="library" /></div>
           <p className="library-access-note">Study-material links open external Google Drive folders; access depends on the folder owners’ sharing permissions. Bare Act links open official government documents from India Code or the Ministry of Home Affairs. Check the latest amendments and commencement provisions when using legal texts.</p>
           <p className="library-return"><Link className="btn" href="/"><ActionArrow direction="left" /> Return to Students’ Union</Link></p>
