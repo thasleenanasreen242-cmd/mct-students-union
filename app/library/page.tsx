@@ -58,7 +58,11 @@ export default function LibraryPage() {
             <div><div className="eyebrow">ACADEMIC RESOURCE CENTRE</div><h2>Built for law students.</h2></div>
             <p>Explore question papers, study materials and legal reference resources.</p>
           </div>
-          <div className="library-folder-grid">
+          <nav className="knowledge-nav" aria-label="Legal knowledge centre sections">
+            <a href="#bare-acts">Bare Acts</a><a href="#legal-articles">Legal articles</a><a href="#case-summaries">Case summaries</a><a href="#moot-court">Moot court</a><a href="#question-papers">Question papers</a>
+          </nav>
+          <div className="knowledge-intro"><span className="eyebrow">YOUR LEGAL LEARNING SPACE</span><h2>Research. Understand. Argue.</h2><p>A structured starting point for legislation, legal research, case reading and advocacy practice.</p></div>
+          <div className="library-folder-grid" id="question-papers">
             <article className="library-folder">
               <span className="num">01 / ACADEMICS</span>
               <h3>Question papers, study materials &amp; model answers</h3>
@@ -77,6 +81,11 @@ export default function LibraryPage() {
               </div>
               <div className="library-source-note">Official government PDFs · <a href="https://indiacode.gov.in/" target="_blank" rel="noopener noreferrer">Find a document on India Code</a> if a PDF doesn’t open · Judgments coming later</div>
             </article>
+          </div>
+          <div className="knowledge-extra-grid">
+            <article className="knowledge-extra" id="legal-articles"><span className="num">03 / LEGAL RESEARCH</span><h3>Legal articles &amp; explainers</h3><p>Build your understanding with student-friendly legal explainers, research notes and subject-wise reading material.</p><span className="knowledge-status">Curated articles coming soon</span></article>
+            <article className="knowledge-extra" id="case-summaries"><span className="num">04 / CASE LAW</span><h3>Case summaries</h3><p>Organised case briefs with facts, issues, decisions and legal principles to support classroom learning and exam revision.</p><span className="knowledge-status">Case collection coming soon</span></article>
+            <article className="knowledge-extra" id="moot-court"><span className="num">05 / ADVOCACY</span><h3>Moot court resources</h3><p>Find guidance for memorial writing, research, oral submissions, authorities and moot court preparation.</p><span className="knowledge-status">Moot resources coming soon</span></article>
           </div>
           <div style={{marginTop:32}}><h2>Union-managed PDF collection</h2><p>Study documents uploaded by authorised Union administration.</p><PublishedUnionContent kind="library" /></div>
           <p className="library-access-note">Study-material links open external Google Drive folders; access depends on the folder owners’ sharing permissions. Bare Act links open official government documents from India Code or the Ministry of Home Affairs. Check the latest amendments and commencement provisions when using legal texts.</p>
