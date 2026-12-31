@@ -2,9 +2,9 @@
   grid-column: 1 / -1;
   position: relative;
   display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 10px 14px;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 10px;
   width: 100%;
   max-width: 100%;
   margin-top: 8px;
@@ -30,7 +30,7 @@
 
 .credit:after {
   content: "CREATIVE · DIGITAL · STRATEGY";
-  margin-left: auto;
+  margin-left: 0;
   color: rgba(205,217,229,.52);
   font-size: 8px;
   font-weight: 700;
@@ -48,6 +48,7 @@
   min-height: 42px;
   padding: 9px 15px;
   border-radius: 6px;
+  width: fit-content;
   text-decoration: none;
   transition: color .22s ease, background .22s ease, border-color .22s ease, transform .22s ease, box-shadow .22s ease;
 }
@@ -102,12 +103,12 @@
 @media (max-width: 600px) {
   .credit {
     display: grid;
-    grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+    grid-template-columns: minmax(0,1fr);
     gap: 10px;
     padding: 15px 13px;
   }
-  .credit:before { grid-column: 1 / -1; font-size: 8px; }
-  .credit:after { grid-column: 1 / -1; grid-row: 4; margin: 2px 0 0; }
+  .credit:before { grid-column: 1; font-size: 8px; }
+  .credit:after { grid-column: 1; grid-row: auto; margin: 2px 0 0; }
   .credit a.website,.credit a.instagram {
     min-width: 0;
     min-height: 42px;
