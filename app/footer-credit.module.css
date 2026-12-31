@@ -45,12 +45,19 @@
   border: 0;
   border-radius: 0;
   background: transparent;
-  color: #fff;
-  font-size: 17px;
-  font-weight: 850;
+  color: #e8c98f;
+  background: linear-gradient(105deg, #f4dfb5 0%, #c5a164 48%, #f7e7c8 72%, #c5a164 100%);
+  background-size: 220% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 18px;
+  font-weight: 900;
   letter-spacing: -.045em;
   text-decoration: none;
-  transition: color .2s ease, transform .2s ease;
+  position: relative;
+  transition: transform .25s ease, filter .25s ease;
+  animation: brandpilot-gold-sheen 7s ease-in-out infinite;
 }
 
 .credit a.website:before {
@@ -60,12 +67,17 @@
   border: 1px solid #d8b879;
   border-radius: 2px;
   transform: rotate(45deg);
-  box-shadow: 0 0 12px rgba(216,184,121,.22);
+  box-shadow: 0 0 13px rgba(216,184,121,.32);
+  transition: transform .25s ease, box-shadow .25s ease;
 }
 
 .credit a.website:hover {
-  color: #e8c98f;
-  transform: translateY(-1px);
+  filter: drop-shadow(0 0 9px rgba(216,184,121,.22));
+  transform: translateY(-2px);
+}
+.credit a.website:hover:before {
+  transform: rotate(135deg) scale(1.12);
+  box-shadow: 0 0 17px rgba(216,184,121,.5);
 }
 
 .credit a.instagram {
@@ -100,6 +112,11 @@
   .credit a.website { font-size: 16px; }
   .credit a.instagram { margin-left: auto; font-size: 9px; }
 }
+@keyframes brandpilot-gold-sheen {
+  0%, 72%, 100% { background-position: 100% 50%; }
+  86% { background-position: 0% 50%; }
+}
 @media(prefers-reduced-motion:reduce) {
-  .credit a.website,.credit a.instagram { transition: none; }
+  .credit a.website,.credit a.instagram,.credit a.website:before { transition: none; }
+  .credit a.website { animation: none; }
 }
