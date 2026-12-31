@@ -28,7 +28,7 @@ export default function TransparencyPage() {
         <section className={styles.hero} aria-labelledby="transparency-title">
           <div>
             <div className={styles.eyebrow}>Union transparency</div>
-            <h1 id="transparency-title">Accountability,<br /> made visible.</h1>
+            <h1 id="transparency-title">Transparency,<br /> made visible.</h1>
             <p>Verified totals for student issues, programmes and welfare initiatives.</p>
           </div>
           <div className={styles.heroIcon} aria-hidden="true"><CourtIcon name="landmark" /></div>
