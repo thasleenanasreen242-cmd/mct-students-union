@@ -9,7 +9,7 @@
   max-width: 100%;
   margin-top: 8px;
   padding: 18px 20px;
-  border: 1px solid rgba(197,161,100,.22);
+  border: 1px solid rgba(255,255,255,.12);
   border-radius: 10px;
   background: linear-gradient(105deg,rgba(255,255,255,.055),rgba(255,255,255,.018));
   color: #bdcbd9;
@@ -22,7 +22,7 @@
   content: "A DIGITAL EXPERIENCE BY";
   display: block;
   flex: 0 0 100%;
-  color: #c5a164;
+  color: #cbd5df;
   font-size: 9px;
   font-weight: 800;
   letter-spacing: .2em;
@@ -55,7 +55,7 @@
 .credit a.website {
   position: relative;
   min-width: 150px;
-  border: 1px solid rgba(197,161,100,.7);
+  border: 1px solid rgba(255,255,255,.2);
   background: linear-gradient(110deg,#a91532 0%,#c51d3d 58%,#9e1938 100%);
   color: #fff;
   font-size: 14px;
@@ -69,21 +69,21 @@
   width: 7px;
   height: 7px;
   border-radius: 2px;
-  background: #e4c58c;
-  box-shadow: 0 0 12px rgba(228,197,140,.45);
+  background: #d7e0e9;
+  box-shadow: 0 0 10px rgba(215,224,233,.2);
   transform: rotate(45deg);
 }
 
 .credit a.website:hover {
   transform: translateY(-2px);
-  border-color: #e5c895;
+  border-color: rgba(255,255,255,.42);
   background: linear-gradient(110deg,#c51d3d,#d12c50);
   box-shadow: 0 10px 24px rgba(174,19,57,.3);
 }
 
 .credit a.instagram {
   min-width: 142px;
-  border: 1px solid rgba(197,161,100,.3);
+  border: 1px solid rgba(255,255,255,.14);
   background: rgba(7,26,48,.24);
   color: #d6e0e9;
   font-size: 11px;
@@ -92,12 +92,12 @@
 
 .credit a.instagram:hover {
   transform: translateY(-2px);
-  border-color: rgba(197,161,100,.72);
-  background: rgba(197,161,100,.09);
+  border-color: rgba(255,255,255,.35);
+  background: rgba(255,255,255,.06);
   color: #fff;
 }
 
-.credit a:focus-visible { outline: 2px solid #e5c895; outline-offset: 3px; }
+.credit a:focus-visible { outline: 2px solid #d7e0e9; outline-offset: 3px; }
 
 @media (max-width: 600px) {
   .credit {
