@@ -858,3 +858,59 @@ main:focus { outline: none; }
     transition-duration: .01ms !important;
   }
 }
+
+
+/* MCT visual identity system — shared across all routes */
+:root {
+  --mct-navy: #071a30;
+  --mct-navy-deep: #041326;
+  --mct-crimson: #c51d3d;
+  --mct-crimson-dark: #a91532;
+  --mct-gold: #d8b879;
+  --mct-paper: #f6f7f8;
+  --mct-ink: #13263b;
+  --mct-muted: #65758a;
+  --mct-line: rgba(15, 39, 62, .13);
+}
+html, body { background: var(--mct-paper); color: var(--mct-ink); }
+body { font-family: "Manrope", "DM Sans", "Segoe UI", sans-serif; }
+.connect { color: var(--mct-ink); font-family: "Manrope", "DM Sans", "Segoe UI", sans-serif; }
+.connect .nav {
+  position: sticky; top: 0; z-index: 60;
+  background: rgba(5, 23, 44, .97);
+  border-bottom: 1px solid rgba(216, 184, 121, .28);
+  box-shadow: 0 8px 26px rgba(4, 19, 38, .12);
+  backdrop-filter: blur(16px);
+}
+.connect .navinner { min-height: 82px; }
+.connect .union-identity { gap: 12px; color: #fff; }
+.connect .union-identity img { width: 47px; height: 55px; object-fit: contain; }
+.connect .union-identity strong { color: #fff; font-size: 13px; letter-spacing: .055em; }
+.connect .union-identity strong em { color: #f05a70; font-style: normal; }
+.connect .union-identity small { color: #bdc9d6; font-size: 8px; letter-spacing: .14em; }
+.connect .navlinks a, .connect .mobilelinks a { color: #e8edf3; }
+.connect .navlinks a:hover, .connect .mobilelinks a:hover { color: var(--mct-gold); }
+.connect .navbtn, .connect .btn { background: var(--mct-crimson); border: 1px solid var(--mct-crimson); color: #fff !important; }
+.connect .navbtn:hover, .connect .btn:hover { background: var(--mct-crimson-dark); border-color: var(--mct-crimson-dark); }
+.connect .innerhero, .connect .hero:not(.hero-section) { background: linear-gradient(120deg, #041326 0%, #0b2a49 68%, #701b36 120%); }
+.connect .innerhero h1, .connect .hero h1 { color: #fff; }
+.connect .eyebrow, .connect .num, .connect .status { color: var(--mct-crimson); }
+.connect .innerhero .eyebrow, .connect .hero .eyebrow { color: #f1bdc7; }
+.connect .footer {
+  background: linear-gradient(118deg, #041326 0%, #081f39 72%, #35172b 100%);
+  border-top: 2px solid var(--mct-crimson);
+  color: #e9eef4;
+}
+.connect .footer .logo { color: #fff; font-family: "Manrope", sans-serif; font-weight: 850; letter-spacing: .035em; }
+.connect .footer .logo span { color: #f05a70; }
+.connect .footer p, .connect .footerbottom { color: #aebdcd; }
+.connect .footerlinks a { color: #d9e1ea; transition: color .2s ease; }
+.connect .footerlinks a:hover { color: var(--mct-gold); }
+.connect a:focus-visible, .connect button:focus-visible { outline: 2px solid var(--mct-gold); outline-offset: 4px; }
+@media (max-width: 760px) {
+  .connect .navinner { min-height: 74px; }
+  .connect .union-identity img { width: 42px; height: 49px; }
+  .connect .union-identity strong { font-size: 11px; }
+  .connect .union-identity small { font-size: 7px; }
+}
+@media (prefers-reduced-motion: reduce) { .connect *, .connect *::before, .connect *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; } }
