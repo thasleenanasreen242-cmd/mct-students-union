@@ -151,3 +151,23 @@
 .dashboard .rate meter::-webkit-meter-bar { background: #e6ebf2; }
 .dashboard .rate meter::-webkit-meter-optimum-value { background: #a41436; }
 .dashboard .rate meter::-moz-meter-bar { background: #a41436; }
+
+
+/* Premium dashboard cards using the established MCT palette */
+.panel{background:linear-gradient(145deg,#f7f8fa 0%,#f1f4f7 100%);border:1px solid #e1e7ed;border-radius:16px;box-shadow:0 16px 38px rgba(7,26,48,.055)}
+.metric{position:relative;overflow:hidden;border:1px solid #e2e7ed;border-radius:12px;background:linear-gradient(145deg,#fff 0%,#fbfcfd 100%);box-shadow:0 8px 22px rgba(7,26,48,.045);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.metric:before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,#b52245,#c5a164)}
+.icon{background:linear-gradient(145deg,#b52245,#7f1734);box-shadow:0 6px 14px rgba(181,34,69,.18)}
+.metric dt{color:#52677c}
+.metric dd{color:#071a30;letter-spacing:-.04em}
+.chart{border:1px solid #e1e7ed;border-radius:12px;box-shadow:0 10px 26px rgba(7,26,48,.045)}
+.chartTrack{height:10px;border-radius:99px;background:#edf0f4}
+.chartTrack>span{border-radius:99px;background:linear-gradient(90deg,#8f1938,#b52245 72%,#c5a164)}
+.rate{border-radius:9px}
+.dashboard .rate{background:linear-gradient(145deg,#fff,#f7f8fa)}
+.dashboard .rateHeading strong{color:#b52245}
+.dashboard .rate meter::-webkit-meter-optimum-value,.dashboard .rate meter::-moz-meter-bar{background:#b52245}
+.panel .browse{min-height:44px;border:1px solid #b52245;border-radius:6px;background:#b52245;box-shadow:0 7px 16px rgba(181,34,69,.15);transition:transform .2s,background .2s,border-color .2s}
+.panel .browse:hover{background:#071a30;border-color:#c5a164;transform:translateY(-1px)}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.metric:hover{transform:translateY(-3px);border-color:rgba(197,161,100,.65);box-shadow:0 15px 30px rgba(7,26,48,.09)}}
+@media(prefers-reduced-motion:reduce){.metric,.panel .browse{transition:none}}
