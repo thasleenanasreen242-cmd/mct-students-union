@@ -200,3 +200,50 @@
 @media(max-width:850px){.subject-collection-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.subject-collections,.case-law-library{padding:19px;border-radius:15px}.subject-collections-heading,.case-law-heading{align-items:flex-start}.subject-collection-grid{grid-template-columns:1fr}.case-law-controls,.case-law-detail{grid-template-columns:1fr}.case-law-card{padding:16px}.case-law-card h3{font-size:18px}}
 @media(prefers-reduced-motion:reduce){.subject-collection{transition:none}}
+
+
+/* Premium editorial finish — crimson markers, gold rules and refined depth */
+.connect.library-page .library-resources{scroll-behavior:smooth}
+.connect .library-resources .sectionhead .eyebrow,
+.connect .knowledge-intro>.eyebrow,
+.resource-explorer-heading .eyebrow,
+.subject-collections-heading .eyebrow,
+.case-law-heading .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#a52243;font-size:10px;font-weight:850;letter-spacing:.16em}
+.connect .library-resources .sectionhead .eyebrow:before,
+.connect .knowledge-intro>.eyebrow:before,
+.resource-explorer-heading .eyebrow:before,
+.subject-collections-heading .eyebrow:before,
+.case-law-heading .eyebrow:before{content:"";display:inline-block;width:19px;height:2px;background:#ad2949;box-shadow:8px 0 0 -0.5px #ad2949}
+.connect .knowledge-intro{position:relative;padding-bottom:18px}
+.connect .knowledge-intro:after{content:"";display:block;width:76px;height:2px;margin-top:17px;background:linear-gradient(90deg,#c49a54 0 65%,rgba(196,154,84,.15) 65% 100%)}
+.connect .library-folder,.connect .knowledge-extra,.resource-explorer,.subject-collections,.case-law-library{box-shadow:0 12px 30px rgba(7,28,48,.055),0 2px 5px rgba(7,28,48,.025)}
+.connect .library-folder:before,.connect .knowledge-extra:before{content:"";position:absolute;top:0;left:25px;width:48px;height:2px;background:#c5a164;opacity:.9}
+.connect .library-folder,.connect .knowledge-extra{transform:translateZ(0);transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s,border-color .3s}
+.connect .library-resource-links a{position:relative}
+.connect .library-resource-links a:before{content:"";display:inline-block;flex:none;width:17px;height:20px;margin-right:2px;border:1px solid #c99da9;border-radius:3px;background:linear-gradient(135deg,#fff 0 72%,#f4dfe5 72%);box-shadow:inset 0 -4px 0 rgba(165,34,67,.06)}
+.connect .library-bare-act-links a:before{width:15px;height:18px}
+.connect .knowledge-nav a{position:relative}
+.connect .knowledge-nav a:after{content:"";position:absolute;left:14px;right:14px;bottom:5px;height:1px;background:#c5a164;transform:scaleX(0);transform-origin:left;transition:transform .22s}
+.connect .knowledge-nav a:hover:after,.connect .knowledge-nav a:focus-visible:after{transform:scaleX(1)}
+.resource-result,.subject-collection,.case-law-card{box-shadow:0 4px 14px rgba(8,31,53,.025);transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s,border-color .25s,background .25s}
+.resource-result:hover,.subject-collection:hover{box-shadow:0 12px 24px rgba(8,31,53,.085)}
+.case-law-heading-actions{display:flex;align-items:center;gap:9px;flex:none}
+.reading-mode-toggle{padding:8px 11px;border:1px solid #d8c7a8;border-radius:8px;background:#fff;color:#263e55;font-size:10px;font-weight:800;cursor:pointer;white-space:nowrap}
+.reading-mode-toggle:hover{border-color:#b99a64;background:#fbf8f1}
+.case-law-library.reading-dark{border-color:#263c52;background:linear-gradient(145deg,#0a1d30,#10283e);box-shadow:0 18px 48px rgba(3,14,25,.22)}
+.case-law-library.reading-dark .case-law-heading h2,.case-law-library.reading-dark .case-law-card h3{color:#f4f1e9}
+.case-law-library.reading-dark .case-law-heading p,.case-law-library.reading-dark .case-law-act,.case-law-library.reading-dark .case-law-detail p,.case-law-library.reading-dark .case-law-detail li,.case-law-library.reading-dark .case-law-citation{color:#c0cbd6}
+.case-law-library.reading-dark .case-law-card{border-color:#30465b;border-left-color:#c44b68;background:#132b42;box-shadow:0 8px 22px rgba(0,0,0,.12)}
+.case-law-library.reading-dark .case-law-act strong{color:#e6d4b0}
+.case-law-library.reading-dark .case-law-toggle{border-color:#6d4351;background:#2b2633;color:#f0c5d0}
+.case-law-library.reading-dark .case-law-detail{border-top-color:#33495d}
+.case-law-library.reading-dark .case-law-detail h4{color:#e6bd79}
+.case-law-library.reading-dark .case-law-disclaimer{color:#aebdcb}
+.case-law-library.reading-dark .reading-mode-toggle{border-color:#b99a64;background:#1a334a;color:#f2dfbd}
+.case-law-library.reading-dark .case-law-count{border-color:#60404b;background:#2b2633;color:#f0c5d0}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .connect .library-folder:hover,.connect .knowledge-extra:hover{transform:translateY(-6px) perspective(900px) rotateX(.35deg);box-shadow:0 22px 44px rgba(7,28,48,.12)}
+ .case-law-card:hover{transform:translateY(-2px);box-shadow:0 13px 28px rgba(7,28,48,.08)}
+}
+@media(max-width:650px){.case-law-heading-actions{align-items:flex-end;flex-direction:column;gap:7px}.case-law-heading-actions .case-law-count{font-size:9px}.reading-mode-toggle{font-size:9px;padding:7px 8px}}
+@media(prefers-reduced-motion:reduce){.connect .knowledge-nav a:after,.connect .library-folder,.connect .knowledge-extra,.resource-result,.subject-collection,.case-law-card{transition:none!important}}
