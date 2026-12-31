@@ -3,6 +3,7 @@ import "./globals.css";
 import "./premium-type.css";
 import "./modern-refresh.css";
 import "./cinematic-experience.css";
+import "./shared-page-theme.css";
 import CinematicEnhancements from "./components/CinematicEnhancements";
 import MCTChatBot from "./components/MCTChatBot";
 import { ClerkProvider } from "@clerk/nextjs";
