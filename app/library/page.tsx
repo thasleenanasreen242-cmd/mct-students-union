@@ -72,7 +72,7 @@ export default function LibraryPage() {
                 <a href="https://drive.google.com/drive/folders/16K7BELHTotsZm7wT0GLx05qLvmnlLAjN" target="_blank" rel="noopener noreferrer">Study Resources 02 <span aria-hidden="true"><ActionArrow /></span></a>
               </div>
             </article>
-            <article className="library-folder">
+            <article className="library-folder" id="bare-acts">
               <span className="num">02 / ACADEMICS</span>
               <h3>Bare Acts &amp; judgments</h3>
               <p>Read the texts of key Indian laws directly from the Government of India’s India Code collection.</p>
@@ -92,7 +92,7 @@ export default function LibraryPage() {
           <p className="library-return"><Link className="btn" href="/"><ActionArrow direction="left" /> Return to Students’ Union</Link></p>
         </div>
       </section>
-      <footer className="footer"><div className="wrap"><div className="logo">MCT <span>STUDENTS&apos; UNION</span></div><p>Learn · Lead · Belong</p><div className="footerlinks"><a href="https://mctlawcollege.org/" target="_blank" rel="noopener noreferrer">Official college website <ActionArrow /></a></div></div></footer>
+      <footer className="footer library-footer"><div className="wrap"><div className="library-footer-brand"><img src="https://mctlawcollege.org/assets/images/branding/logo-new.webp" alt="MCT College of Legal Studies crest" width="54" height="62"/><div><div className="logo">MCT <span>STUDENTS&apos; UNION</span></div><p>Learn · Lead · Belong</p></div></div><div className="footerlinks"><a href="https://mctlawcollege.org/" target="_blank" rel="noopener noreferrer">Official college website <ActionArrow /></a><Link href="/">Students&apos; Union home <ActionArrow /></Link></div><div className="footerbottom">MCT College of Legal Studies · Academic Resource Centre</div></div></footer>
     </main>
   );
 }
