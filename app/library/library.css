@@ -35,3 +35,86 @@
 @media(max-width:800px){.knowledge-extra-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.knowledge-extra-grid{grid-template-columns:1fr}.knowledge-extra{min-height:190px;padding:20px}.knowledge-nav{gap:7px}.connect .knowledge-nav a{font-size:11px;padding:8px 10px}}
 @media(prefers-reduced-motion:reduce){.knowledge-extra,.knowledge-nav a{transition:none!important}}
+
+
+/* Digital Library — premium academic editorial layout */
+.connect.library-page{}
+.connect .library-resources{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(180deg,#f7f9fc 0%,#fff 46%,#f5f7fa 100%)}
+.connect .library-resources:before{content:"";position:absolute;z-index:-1;top:0;right:-180px;width:520px;height:520px;border:1px solid rgba(13,43,70,.055);border-radius:50%;box-shadow:0 0 0 42px rgba(13,43,70,.018),0 0 0 84px rgba(13,43,70,.012);pointer-events:none}
+.connect .innerhero{position:relative;overflow:hidden;padding:82px 0 76px!important;background:radial-gradient(ellipse at 82% 20%,rgba(198,39,73,.2),transparent 35%),linear-gradient(118deg,#071a30 0%,#103653 65%,#4a2442 100%)!important}
+.connect .innerhero:after{content:"";position:absolute;right:8%;top:12%;width:260px;height:260px;border:1px solid rgba(225,190,124,.2);border-radius:50%;box-shadow:0 0 0 25px rgba(225,190,124,.035),0 0 0 52px rgba(225,190,124,.025);pointer-events:none}
+.connect .innerhero .wrap{position:relative;z-index:1}
+.connect .innerhero .breadcrumbs{color:#c3d0df;font-size:10px;letter-spacing:.16em}
+.connect .innerhero .eyebrow{margin-top:32px;color:#e6bd79}
+.connect .innerhero h1{max-width:800px;margin:15px 0 14px;color:#fff;font-size:clamp(38px,5.5vw,64px);line-height:1.04;letter-spacing:-.055em}
+.connect .innerhero p{max-width:570px;color:#c5d3e0;font-size:15px;line-height:1.8}
+.connect .library-resources .sectionhead{align-items:end;gap:28px}
+.connect .library-resources .sectionhead h2{color:#0b2946;letter-spacing:-.045em}
+.connect .library-resources .sectionhead p{max-width:360px}
+.connect .knowledge-nav{position:sticky;top:12px;z-index:8;display:flex;gap:7px;margin:28px 0 54px;padding:9px;width:max-content;max-width:100%;overflow-x:auto;white-space:nowrap;border:1px solid rgba(15,43,68,.1);border-radius:14px;background:rgba(255,255,255,.9);box-shadow:0 9px 28px rgba(10,34,59,.07);backdrop-filter:blur(14px)}
+.connect .knowledge-nav a{padding:10px 14px;border:1px solid transparent;border-radius:9px;background:transparent;color:#344c63;font-size:11px;font-weight:750;transition:background .2s,color .2s,border-color .2s}
+.connect .knowledge-nav a:hover,.connect .knowledge-nav a:focus-visible{background:#0c2b49;border-color:#0c2b49;color:#fff;outline:none}
+.connect .knowledge-intro{max-width:780px;margin:0 0 27px}
+.connect .knowledge-intro .eyebrow{color:#b52a49}
+.connect .knowledge-intro h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.05em}
+.connect .knowledge-intro p{font-size:14px}
+.connect .library-folder-grid{align-items:stretch;gap:20px}
+.connect .library-folder{position:relative;isolation:isolate;overflow:hidden;min-width:0;padding:30px!important;border:1px solid #dce5ee!important;border-radius:20px!important;background:linear-gradient(150deg,#fff 0%,#fff 58%,#f2f5f9 100%)!important;box-shadow:0 14px 36px rgba(9,34,59,.065)!important;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.connect .library-folder:after{content:"";position:absolute;z-index:-1;right:-45px;top:-55px;width:180px;height:180px;border:1px solid rgba(14,47,77,.08);border-radius:50%;box-shadow:0 0 0 22px rgba(14,47,77,.018),0 0 0 44px rgba(14,47,77,.012);pointer-events:none}
+.connect .library-folder .num,.connect .knowledge-extra .num{font-size:10px;font-weight:850;letter-spacing:.14em;color:#b52a49}
+.connect .library-folder h3{max-width:440px;margin:25px 0 12px;font-size:clamp(21px,2vw,27px);letter-spacing:-.04em;line-height:1.2}
+.connect .library-folder p{max-width:540px;color:#65788b;font-size:13px;line-height:1.75}
+.connect .library-resource-links{gap:8px}
+.connect .library-resource-links a{min-height:48px;padding:13px 14px;border:1px solid #e9d5dc;border-radius:11px;background:#fff8fa;color:#9f2442;font-size:12px;line-height:1.4;transition:transform .2s,border-color .2s,background .2s}
+.connect .library-resource-links a:hover{transform:translateX(3px);border-color:#d76a83;background:#fff0f3}
+.connect .library-resource-links a span{flex:none}
+.connect .library-bare-act-links{grid-template-columns:repeat(2,minmax(0,1fr));align-content:start}
+.connect .library-bare-act-links a{min-height:56px;font-size:11px}
+.connect .library-source-note{padding-top:15px;border-top:1px solid #e5ebf1;color:#6d7d8c;font-size:11px}
+.connect .library-source-note a{color:#a92243;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.connect .knowledge-extra-grid{gap:17px;margin:24px 0 38px}
+.connect .knowledge-extra{min-height:255px;padding:26px;border:1px solid #dce5ee;border-top:3px solid #b92749;border-radius:18px;background:linear-gradient(150deg,#fff,#f4f7fa);box-shadow:0 12px 30px rgba(9,34,59,.05)}
+.connect .knowledge-extra h3{font-size:20px;letter-spacing:-.035em;line-height:1.25}
+.connect .knowledge-extra p{font-size:12px;line-height:1.75}
+.connect .knowledge-status{margin-top:17px;padding:7px 10px;border-radius:7px;background:#f9edf1;color:#a32242;font-size:9px;letter-spacing:.07em}
+.connect .library-access-note{max-width:850px;padding:17px 20px;border-left:3px solid #c32a4c;border-radius:0 12px 12px 0;background:#f0f4f8;color:#5e7082;font-size:12px;line-height:1.8}
+.connect .library-return{margin-top:34px}
+.connect .library-footer .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center}
+.connect .library-footer-brand{display:flex;align-items:center;gap:15px}
+.connect .library-footer-brand img{width:54px;height:62px;object-fit:contain;filter:drop-shadow(0 4px 9px rgba(0,0,0,.18))}
+.connect .library-footer-brand p{margin-top:7px}
+.connect .library-footer .footerlinks{grid-column:2;grid-row:1;align-self:center}
+.connect .library-footer .footerbottom{grid-column:1/-1}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .connect .library-folder:hover{transform:translateY(-5px);border-color:#e7bdc8!important;box-shadow:0 22px 48px rgba(9,34,59,.11)!important}
+ .connect .knowledge-extra:hover{transform:translateY(-5px);border-color:#e7bdc8;box-shadow:0 20px 42px rgba(9,34,59,.1)}
+}
+@media(max-width:800px){
+ .connect .innerhero{padding:65px 0 60px!important}
+ .connect .knowledge-nav{top:7px;margin:22px 0 40px;width:100%}
+ .connect .library-folder-grid{grid-template-columns:1fr}
+ .connect .library-folder{min-height:0!important}
+ .connect .library-bare-act-links{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .connect .library-footer .wrap{grid-template-columns:1fr;gap:0}
+ .connect .library-footer .footerlinks{grid-column:1;grid-row:auto}
+ .connect .library-footer .footerbottom{grid-column:1}
+}
+@media(max-width:560px){
+ .connect .innerhero{padding:54px 0 50px!important}
+ .connect .innerhero .eyebrow{margin-top:24px}
+ .connect .innerhero h1{font-size:clamp(36px,10vw,47px)}
+ .connect .library-resources .sectionhead{display:block}
+ .connect .library-resources .sectionhead p{margin-top:14px}
+ .connect .knowledge-nav{gap:5px;padding:7px;border-radius:12px}
+ .connect .knowledge-nav a{padding:9px 11px;font-size:10px}
+ .connect .library-folder{padding:23px!important;border-radius:16px!important}
+ .connect .library-folder h3{font-size:22px}
+ .connect .library-bare-act-links{grid-template-columns:1fr}
+ .connect .library-bare-act-links a{min-height:46px}
+ .connect .knowledge-extra-grid{grid-template-columns:1fr;gap:12px}
+ .connect .knowledge-extra{min-height:0;padding:22px}
+ .connect .library-footer-brand img{width:48px;height:56px}
+}
+@media(prefers-reduced-motion:reduce){
+ .connect .library-folder,.connect .knowledge-extra,.connect .library-resource-links a{transition:none!important}
+}
